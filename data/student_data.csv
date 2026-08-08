@@ -1,0 +1,1001 @@
+Student_ID,Target_Role,Degree,College_Tier,English_Level,CGPA,Projects,Internships,Python,SQL,Git,DSA,Communication,Certifications,Readiness_Score
+S0001,Machine Learning Engineer,B.Sc,Tier 1,Basic,6.64,4,1,1,1,1,7,9,1,73
+S0002,Data Analyst,MCA,Tier 3,Intermediate,8.48,4,0,0,1,1,7,6,0,61
+S0003,Full Stack Developer,MCA,Tier 2,Intermediate,6.37,4,0,0,1,1,7,4,0,42
+S0004,Machine Learning Engineer,B.Tech,Tier 3,Advanced,8.66,3,1,1,0,1,10,9,3,85
+S0005,Machine Learning Engineer,B.Sc,Tier 3,Advanced,9.51,5,2,1,0,1,9,9,1,98
+S0006,Backend Developer,BCA,Tier 3,Intermediate,6.04,5,2,1,1,1,9,6,0,85
+S0007,Data Analyst,B.Tech,Tier 3,Advanced,8.3,3,1,0,1,0,4,10,4,72
+S0008,Full Stack Developer,MCA,Tier 3,Intermediate,7.86,3,2,1,1,1,9,8,1,90
+S0009,Full Stack Developer,B.Tech,Tier 3,Advanced,9.05,3,0,1,1,1,9,7,2,80
+S0010,AI Engineer,BCA,Tier 2,Advanced,8.19,4,2,1,1,1,9,7,4,98
+S0011,Frontend Developer,BCA,Tier 2,Intermediate,8.67,3,1,1,1,1,6,9,2,75
+S0012,Cloud Engineer,B.Sc,Tier 2,Intermediate,9.37,2,2,0,1,1,8,4,4,73
+S0013,Machine Learning Engineer,B.Tech,Tier 2,Intermediate,8.65,3,1,1,1,1,10,6,3,89
+S0014,Backend Developer,BCA,Tier 2,Basic,9.53,5,1,1,1,1,10,7,2,93
+S0015,Cloud Engineer,BCA,Tier 1,Basic,8.12,2,1,0,0,1,8,5,5,68
+S0016,Backend Developer,BCA,Tier 3,Advanced,6.61,4,2,1,1,1,7,4,0,74
+S0017,Frontend Developer,B.Sc,Tier 1,Basic,9.54,2,2,0,0,1,6,10,0,67
+S0018,Data Scientist,MCA,Tier 1,Advanced,6.67,6,1,1,0,1,9,9,2,79
+S0019,Machine Learning Engineer,B.Tech,Tier 3,Basic,9.58,4,2,1,0,1,8,7,2,81
+S0020,Full Stack Developer,B.Tech,Tier 3,Intermediate,6.73,3,2,0,1,1,6,10,4,74
+S0021,Cloud Engineer,BCA,Tier 2,Intermediate,9.37,5,0,0,0,1,6,8,2,59
+S0022,Frontend Developer,BCA,Tier 3,Basic,7.0,5,2,0,0,1,7,5,1,73
+S0023,AI Engineer,B.Tech,Tier 1,Advanced,8.42,5,2,1,1,1,10,6,4,100
+S0024,Cloud Engineer,B.Sc,Tier 1,Advanced,7.62,5,0,0,1,1,4,4,1,48
+S0025,Data Analyst,B.Sc,Tier 3,Basic,7.84,3,0,1,1,1,5,8,3,72
+S0026,Cloud Engineer,B.Tech,Tier 2,Advanced,6.56,4,0,0,0,1,5,7,4,58
+S0027,Machine Learning Engineer,B.Sc,Tier 3,Advanced,7.65,3,1,1,0,1,7,10,5,75
+S0028,Full Stack Developer,BCA,Tier 1,Advanced,9.43,4,2,0,1,1,8,8,4,83
+S0029,AI Engineer,MCA,Tier 1,Intermediate,7.27,4,2,1,1,1,8,7,0,79
+S0030,Cloud Engineer,B.Tech,Tier 1,Basic,8.3,4,2,0,1,1,7,4,1,62
+S0031,Data Scientist,B.Sc,Tier 1,Basic,7.29,4,2,1,1,1,6,4,5,79
+S0032,Data Analyst,BCA,Tier 2,Basic,7.5,4,0,1,1,1,6,6,0,67
+S0033,Frontend Developer,BCA,Tier 3,Basic,6.88,4,0,0,1,1,8,6,4,65
+S0034,Frontend Developer,B.Sc,Tier 2,Basic,9.5,4,2,0,1,1,7,10,1,85
+S0035,Cloud Engineer,B.Tech,Tier 2,Intermediate,6.16,2,2,0,0,1,6,6,0,44
+S0036,AI Engineer,BCA,Tier 1,Basic,9.57,6,1,1,1,1,10,5,1,96
+S0037,AI Engineer,BCA,Tier 2,Basic,9.58,5,1,1,0,1,9,6,3,89
+S0038,Cloud Engineer,BCA,Tier 2,Advanced,8.88,6,2,0,1,1,8,5,2,82
+S0039,Full Stack Developer,MCA,Tier 2,Basic,7.87,6,1,0,1,1,10,8,5,84
+S0040,AI Engineer,BCA,Tier 3,Advanced,6.86,4,2,1,1,1,9,5,5,95
+S0041,Data Scientist,B.Sc,Tier 3,Advanced,6.01,6,2,1,1,1,8,7,2,83
+S0042,Backend Developer,MCA,Tier 1,Basic,6.46,3,2,0,1,1,7,8,3,64
+S0043,Data Analyst,MCA,Tier 2,Basic,7.34,4,0,1,1,1,7,8,4,75
+S0044,Cloud Engineer,B.Sc,Tier 3,Basic,8.38,6,1,1,0,1,4,10,4,85
+S0045,Cloud Engineer,B.Tech,Tier 2,Advanced,9.09,4,0,0,1,1,7,10,3,66
+S0046,Data Scientist,BCA,Tier 3,Basic,9.0,5,1,1,1,1,8,7,2,84
+S0047,Frontend Developer,B.Tech,Tier 3,Basic,7.87,4,1,0,1,1,5,10,5,82
+S0048,Full Stack Developer,B.Tech,Tier 1,Basic,8.23,4,2,1,1,1,9,4,1,86
+S0049,Data Scientist,B.Sc,Tier 3,Intermediate,8.75,5,2,1,1,1,9,7,5,100
+S0050,Cloud Engineer,MCA,Tier 2,Intermediate,8.76,4,0,0,1,1,8,8,1,61
+S0051,Full Stack Developer,BCA,Tier 3,Intermediate,9.43,6,2,1,1,1,9,4,2,100
+S0052,Machine Learning Engineer,B.Sc,Tier 3,Basic,6.38,6,1,1,1,1,7,6,1,68
+S0053,Data Scientist,B.Tech,Tier 2,Advanced,9.51,5,1,1,1,1,9,8,3,93
+S0054,Full Stack Developer,B.Sc,Tier 1,Intermediate,8.87,6,1,0,1,1,9,7,5,84
+S0055,AI Engineer,BCA,Tier 2,Intermediate,8.54,3,1,1,1,1,8,9,0,75
+S0056,Full Stack Developer,B.Sc,Tier 1,Intermediate,8.27,4,0,0,1,1,9,9,3,67
+S0057,Data Analyst,MCA,Tier 3,Intermediate,7.63,5,1,0,1,0,4,10,1,68
+S0058,Frontend Developer,B.Sc,Tier 3,Intermediate,8.09,3,0,1,0,1,6,5,3,59
+S0059,Data Scientist,BCA,Tier 2,Intermediate,9.47,6,1,1,1,1,8,7,5,94
+S0060,Data Scientist,B.Sc,Tier 1,Intermediate,8.39,4,2,1,1,1,8,7,5,92
+S0061,Data Scientist,B.Sc,Tier 2,Basic,9.04,6,1,1,1,1,9,10,0,94
+S0062,Full Stack Developer,BCA,Tier 1,Advanced,6.2,3,2,0,1,1,10,9,0,63
+S0063,Data Analyst,B.Tech,Tier 1,Advanced,9.22,2,2,0,1,0,6,6,2,65
+S0064,Data Scientist,BCA,Tier 2,Intermediate,8.56,4,1,1,1,1,8,6,1,79
+S0065,AI Engineer,B.Tech,Tier 2,Intermediate,9.41,3,1,1,0,1,8,7,4,78
+S0066,Machine Learning Engineer,B.Tech,Tier 3,Basic,6.72,4,2,1,1,1,8,10,0,79
+S0067,Cloud Engineer,B.Tech,Tier 2,Advanced,7.69,6,0,1,0,1,8,9,3,72
+S0068,Full Stack Developer,BCA,Tier 3,Advanced,9.54,4,0,0,1,1,8,6,5,68
+S0069,Data Analyst,B.Sc,Tier 3,Basic,7.55,2,0,1,1,1,7,5,3,66
+S0070,Backend Developer,B.Sc,Tier 2,Advanced,7.78,5,2,1,1,1,8,4,5,93
+S0071,Cloud Engineer,MCA,Tier 2,Advanced,7.95,3,1,1,1,1,4,9,3,72
+S0072,Backend Developer,B.Sc,Tier 2,Basic,6.64,5,0,1,1,1,10,6,5,84
+S0073,Data Scientist,MCA,Tier 2,Advanced,9.09,6,1,1,1,1,7,10,0,87
+S0074,Backend Developer,B.Sc,Tier 2,Intermediate,9.37,6,1,0,1,1,7,4,2,73
+S0075,Machine Learning Engineer,B.Tech,Tier 2,Advanced,6.78,6,2,1,1,1,10,8,2,100
+S0076,Machine Learning Engineer,BCA,Tier 1,Basic,9.76,3,1,1,1,1,10,6,4,95
+S0077,AI Engineer,MCA,Tier 3,Basic,7.95,4,1,1,1,1,7,5,3,75
+S0078,Data Scientist,MCA,Tier 1,Basic,9.26,6,1,1,0,1,8,4,3,70
+S0079,Data Analyst,B.Sc,Tier 3,Intermediate,8.55,3,0,0,1,1,8,7,2,65
+S0080,Data Scientist,MCA,Tier 1,Intermediate,9.16,5,2,1,1,1,10,4,1,93
+S0081,Data Scientist,B.Sc,Tier 2,Advanced,7.94,6,1,1,1,1,8,10,5,94
+S0082,Data Analyst,BCA,Tier 1,Intermediate,6.31,5,0,1,1,1,4,10,1,66
+S0083,Data Scientist,MCA,Tier 3,Advanced,8.09,5,1,1,0,1,8,4,0,62
+S0084,Machine Learning Engineer,BCA,Tier 3,Advanced,9.01,3,2,1,1,1,7,8,5,87
+S0085,Machine Learning Engineer,MCA,Tier 2,Basic,6.09,3,2,1,1,1,7,4,2,60
+S0086,Data Scientist,B.Tech,Tier 1,Advanced,8.17,4,2,1,0,1,10,10,5,90
+S0087,Frontend Developer,B.Sc,Tier 3,Basic,8.01,4,0,0,0,1,6,4,4,51
+S0088,Cloud Engineer,B.Tech,Tier 2,Basic,7.76,4,0,1,0,1,8,4,2,55
+S0089,Data Analyst,B.Tech,Tier 3,Basic,6.83,3,2,1,1,0,6,7,1,72
+S0090,Data Analyst,B.Sc,Tier 2,Basic,9.92,4,2,0,1,0,5,8,4,78
+S0091,Data Analyst,B.Tech,Tier 1,Basic,8.18,3,2,1,1,1,6,9,0,82
+S0092,Data Analyst,B.Sc,Tier 2,Intermediate,6.31,3,0,1,1,1,7,10,3,67
+S0093,Data Scientist,MCA,Tier 2,Intermediate,7.43,6,1,1,0,1,8,4,3,66
+S0094,Data Analyst,BCA,Tier 1,Intermediate,9.69,3,1,1,1,0,8,10,4,85
+S0095,Cloud Engineer,B.Sc,Tier 2,Basic,7.18,4,2,0,1,1,5,9,3,72
+S0096,Data Scientist,B.Tech,Tier 3,Advanced,7.07,5,1,1,0,1,9,10,4,83
+S0097,AI Engineer,B.Tech,Tier 3,Basic,9.85,6,2,1,1,1,9,5,0,100
+S0098,AI Engineer,BCA,Tier 3,Basic,7.54,4,2,1,0,1,7,5,3,75
+S0099,Backend Developer,B.Sc,Tier 1,Intermediate,7.47,6,1,0,1,1,9,4,0,70
+S0100,Cloud Engineer,B.Sc,Tier 1,Advanced,6.31,6,1,0,0,1,4,7,1,49
+S0101,Full Stack Developer,BCA,Tier 2,Advanced,7.98,5,2,0,1,1,6,9,5,87
+S0102,Frontend Developer,MCA,Tier 1,Intermediate,6.88,2,2,1,1,1,5,5,0,64
+S0103,Data Scientist,BCA,Tier 1,Advanced,6.24,3,2,1,0,1,9,9,1,66
+S0104,Machine Learning Engineer,BCA,Tier 1,Intermediate,6.44,4,1,1,1,1,7,10,4,71
+S0105,Backend Developer,BCA,Tier 1,Intermediate,6.48,5,2,0,1,1,9,9,0,76
+S0106,Data Scientist,MCA,Tier 3,Basic,7.56,6,1,1,1,1,7,8,3,85
+S0107,Backend Developer,MCA,Tier 3,Intermediate,7.25,5,0,0,1,1,8,5,5,70
+S0108,Data Analyst,BCA,Tier 2,Intermediate,6.4,2,0,0,1,1,6,10,4,58
+S0109,Machine Learning Engineer,MCA,Tier 1,Intermediate,6.58,5,2,1,1,1,9,4,2,91
+S0110,Full Stack Developer,B.Sc,Tier 1,Intermediate,6.42,6,0,0,1,1,8,10,3,61
+S0111,Full Stack Developer,BCA,Tier 1,Basic,6.41,6,1,0,1,1,6,10,1,62
+S0112,Backend Developer,B.Tech,Tier 2,Basic,9.66,6,2,0,1,1,7,8,5,97
+S0113,Data Analyst,B.Sc,Tier 3,Intermediate,9.43,5,1,0,1,0,4,9,1,69
+S0114,Data Analyst,B.Tech,Tier 3,Basic,7.48,5,2,1,1,1,7,9,3,93
+S0115,AI Engineer,B.Sc,Tier 2,Intermediate,9.1,3,2,1,0,1,8,6,2,77
+S0116,AI Engineer,B.Sc,Tier 2,Basic,7.72,6,1,1,0,1,9,4,1,79
+S0117,Frontend Developer,B.Sc,Tier 3,Basic,7.86,2,1,0,0,1,6,7,0,55
+S0118,Frontend Developer,B.Sc,Tier 3,Basic,8.53,3,0,0,0,1,6,6,4,57
+S0119,Full Stack Developer,MCA,Tier 2,Intermediate,7.58,3,2,0,1,1,10,10,5,82
+S0120,Frontend Developer,MCA,Tier 1,Advanced,6.23,6,1,0,1,1,6,6,5,69
+S0121,Data Scientist,B.Tech,Tier 1,Advanced,7.15,3,2,1,0,1,7,9,0,68
+S0122,Machine Learning Engineer,B.Tech,Tier 3,Intermediate,6.53,4,2,1,1,1,7,7,4,83
+S0123,Full Stack Developer,BCA,Tier 2,Intermediate,8.2,3,2,0,1,1,7,6,0,69
+S0124,Frontend Developer,B.Tech,Tier 1,Basic,9.8,6,0,1,1,1,4,8,2,82
+S0125,Backend Developer,MCA,Tier 2,Basic,6.11,3,2,0,1,1,6,4,2,54
+S0126,Full Stack Developer,MCA,Tier 1,Intermediate,9.93,3,1,0,1,1,10,8,5,79
+S0127,AI Engineer,B.Sc,Tier 2,Advanced,9.64,6,1,1,1,1,8,9,4,92
+S0128,AI Engineer,B.Sc,Tier 3,Advanced,6.88,4,2,1,0,1,7,8,1,73
+S0129,Backend Developer,B.Tech,Tier 2,Advanced,7.64,5,2,1,1,1,10,10,5,100
+S0130,Backend Developer,B.Sc,Tier 2,Intermediate,9.93,4,0,0,1,1,9,7,1,70
+S0131,Full Stack Developer,MCA,Tier 3,Intermediate,7.11,5,0,0,1,1,8,5,0,61
+S0132,Cloud Engineer,B.Tech,Tier 3,Advanced,9.01,6,0,1,0,1,5,6,1,64
+S0133,Data Scientist,B.Sc,Tier 3,Intermediate,8.14,6,2,1,1,1,9,10,1,100
+S0134,Machine Learning Engineer,B.Sc,Tier 1,Intermediate,6.01,6,1,1,0,1,8,10,3,68
+S0135,Data Scientist,B.Tech,Tier 3,Intermediate,7.9,4,1,1,0,1,6,5,0,62
+S0136,Machine Learning Engineer,B.Tech,Tier 1,Intermediate,8.65,5,2,1,0,1,10,10,2,100
+S0137,Backend Developer,MCA,Tier 1,Basic,7.58,6,0,0,1,1,9,6,3,73
+S0138,AI Engineer,MCA,Tier 1,Advanced,6.08,3,1,1,0,1,7,10,0,56
+S0139,Data Analyst,MCA,Tier 2,Advanced,8.6,3,0,0,1,0,5,6,3,56
+S0140,Full Stack Developer,MCA,Tier 3,Advanced,8.66,3,0,0,1,1,6,10,3,61
+S0141,Data Analyst,B.Tech,Tier 3,Advanced,8.94,5,0,0,1,0,7,10,0,66
+S0142,Cloud Engineer,BCA,Tier 2,Basic,8.44,5,0,0,0,1,4,6,0,50
+S0143,Machine Learning Engineer,B.Sc,Tier 1,Basic,9.89,3,1,1,1,1,10,9,4,97
+S0144,Backend Developer,MCA,Tier 2,Advanced,8.36,5,1,1,1,1,9,4,3,84
+S0145,Cloud Engineer,BCA,Tier 1,Intermediate,6.81,3,0,1,1,1,6,9,3,66
+S0146,Frontend Developer,B.Tech,Tier 1,Advanced,8.55,2,0,0,0,1,8,6,2,53
+S0147,Data Scientist,B.Tech,Tier 3,Advanced,8.39,5,1,1,1,1,9,7,1,88
+S0148,AI Engineer,B.Tech,Tier 1,Intermediate,7.52,4,1,1,1,1,10,8,4,94
+S0149,Backend Developer,BCA,Tier 1,Advanced,9.52,5,1,0,1,1,8,5,5,83
+S0150,Frontend Developer,BCA,Tier 3,Intermediate,7.23,6,0,0,1,1,5,6,2,67
+S0151,Backend Developer,MCA,Tier 3,Advanced,9.21,5,1,1,1,1,9,6,4,95
+S0152,Backend Developer,MCA,Tier 2,Advanced,9.78,5,2,1,1,1,10,4,1,97
+S0153,Backend Developer,BCA,Tier 2,Advanced,8.53,4,1,0,1,1,8,10,4,80
+S0154,Frontend Developer,B.Tech,Tier 1,Advanced,8.82,5,1,1,1,1,5,10,2,86
+S0155,Data Analyst,BCA,Tier 1,Intermediate,6.84,5,1,0,1,0,8,10,1,70
+S0156,Cloud Engineer,B.Tech,Tier 3,Intermediate,8.45,2,0,1,1,1,3,4,0,47
+S0157,Full Stack Developer,B.Tech,Tier 3,Basic,6.15,5,0,1,1,1,6,6,0,62
+S0158,Full Stack Developer,MCA,Tier 2,Basic,8.9,3,1,0,1,1,7,5,5,71
+S0159,Data Analyst,B.Sc,Tier 3,Intermediate,8.25,5,0,0,1,0,7,8,5,67
+S0160,AI Engineer,B.Tech,Tier 3,Intermediate,6.46,3,1,1,0,1,7,5,5,62
+S0161,Machine Learning Engineer,B.Sc,Tier 2,Advanced,8.64,5,1,1,0,1,9,6,3,87
+S0162,Data Scientist,B.Sc,Tier 3,Intermediate,8.65,3,2,1,0,1,6,4,2,62
+S0163,Data Scientist,MCA,Tier 3,Advanced,6.18,4,1,1,0,1,10,9,3,67
+S0164,Full Stack Developer,B.Sc,Tier 1,Advanced,7.59,6,0,0,1,1,6,10,1,66
+S0165,AI Engineer,BCA,Tier 2,Intermediate,7.94,5,2,1,1,1,10,4,3,96
+S0166,Machine Learning Engineer,B.Tech,Tier 2,Intermediate,8.51,4,1,1,1,1,7,8,1,76
+S0167,Data Scientist,MCA,Tier 1,Intermediate,7.41,5,2,1,0,1,8,5,5,84
+S0168,AI Engineer,MCA,Tier 3,Intermediate,7.4,3,1,1,1,1,9,8,3,85
+S0169,Backend Developer,MCA,Tier 3,Basic,9.88,4,0,1,1,1,7,7,2,76
+S0170,Data Analyst,B.Tech,Tier 2,Intermediate,9.94,3,2,0,1,1,6,8,1,76
+S0171,AI Engineer,B.Sc,Tier 1,Intermediate,8.28,3,2,1,1,1,10,6,4,97
+S0172,Data Scientist,MCA,Tier 1,Intermediate,7.75,3,2,1,0,1,10,9,1,79
+S0173,Machine Learning Engineer,B.Tech,Tier 2,Advanced,6.13,3,1,1,0,1,10,10,2,72
+S0174,Frontend Developer,B.Sc,Tier 1,Intermediate,6.69,4,1,0,1,1,7,5,1,64
+S0175,Full Stack Developer,BCA,Tier 2,Basic,6.01,3,1,1,1,1,7,4,5,66
+S0176,AI Engineer,B.Tech,Tier 3,Basic,9.43,4,2,1,0,1,8,8,3,82
+S0177,Frontend Developer,MCA,Tier 2,Advanced,7.86,3,2,1,0,1,5,10,5,80
+S0178,Cloud Engineer,B.Tech,Tier 3,Advanced,8.42,3,0,1,0,1,3,6,0,52
+S0179,Machine Learning Engineer,B.Sc,Tier 2,Advanced,9.35,4,1,1,0,1,10,4,1,80
+S0180,Full Stack Developer,MCA,Tier 2,Basic,6.89,4,2,0,1,1,7,6,3,72
+S0181,Frontend Developer,B.Sc,Tier 2,Basic,8.26,4,0,1,1,1,4,9,3,75
+S0182,Full Stack Developer,B.Tech,Tier 2,Basic,7.44,6,2,1,1,1,10,6,3,100
+S0183,Full Stack Developer,B.Sc,Tier 3,Basic,6.06,3,1,1,1,1,7,4,3,61
+S0184,Data Scientist,B.Sc,Tier 1,Basic,8.39,5,1,1,1,1,8,10,2,86
+S0185,Frontend Developer,BCA,Tier 3,Intermediate,9.03,2,2,0,1,1,4,6,0,63
+S0186,Full Stack Developer,BCA,Tier 2,Advanced,9.18,4,1,0,1,1,9,10,2,74
+S0187,Data Scientist,B.Tech,Tier 1,Advanced,7.79,4,2,1,0,1,8,6,0,71
+S0188,Frontend Developer,B.Tech,Tier 2,Intermediate,8.9,4,0,0,1,1,3,5,0,57
+S0189,Machine Learning Engineer,BCA,Tier 1,Intermediate,7.24,6,2,1,1,1,10,10,5,100
+S0190,Cloud Engineer,B.Tech,Tier 1,Intermediate,8.47,5,1,0,0,1,8,7,1,63
+S0191,AI Engineer,B.Tech,Tier 2,Intermediate,8.37,6,2,1,1,1,7,7,5,97
+S0192,Data Scientist,B.Sc,Tier 2,Intermediate,9.51,5,2,1,0,1,7,4,3,76
+S0193,Full Stack Developer,MCA,Tier 3,Advanced,7.2,4,1,1,1,1,8,4,3,75
+S0194,Machine Learning Engineer,B.Tech,Tier 1,Intermediate,6.15,4,2,1,1,1,7,9,5,76
+S0195,Machine Learning Engineer,MCA,Tier 3,Basic,8.87,4,2,1,1,1,9,5,4,98
+S0196,Cloud Engineer,BCA,Tier 1,Basic,9.05,3,2,1,1,1,7,7,3,81
+S0197,Cloud Engineer,BCA,Tier 1,Intermediate,6.31,2,2,0,1,1,4,10,0,51
+S0198,Data Scientist,BCA,Tier 1,Basic,8.27,4,1,1,1,1,6,8,0,77
+S0199,Full Stack Developer,B.Tech,Tier 2,Intermediate,9.12,3,0,0,1,1,6,9,2,60
+S0200,Data Scientist,MCA,Tier 3,Advanced,8.17,5,1,1,0,1,6,5,0,65
+S0201,Frontend Developer,B.Sc,Tier 2,Basic,9.28,2,1,0,1,1,8,7,2,66
+S0202,Data Analyst,BCA,Tier 2,Intermediate,8.7,2,0,1,1,0,6,9,3,69
+S0203,Data Scientist,BCA,Tier 1,Intermediate,7.21,4,2,1,0,1,8,10,2,75
+S0204,Machine Learning Engineer,B.Tech,Tier 1,Advanced,6.65,4,2,1,0,1,8,10,1,75
+S0205,Frontend Developer,B.Tech,Tier 3,Basic,8.73,4,0,1,1,1,4,8,1,72
+S0206,Full Stack Developer,B.Sc,Tier 1,Intermediate,9.58,5,0,1,1,1,7,6,1,79
+S0207,Data Analyst,MCA,Tier 3,Basic,8.47,2,0,1,1,0,4,4,2,52
+S0208,Data Analyst,BCA,Tier 3,Intermediate,8.3,2,0,1,1,0,8,8,4,69
+S0209,Machine Learning Engineer,BCA,Tier 2,Intermediate,9.28,6,2,1,0,1,10,10,4,100
+S0210,Full Stack Developer,BCA,Tier 2,Intermediate,8.68,5,0,1,1,1,10,7,2,87
+S0211,Cloud Engineer,BCA,Tier 1,Basic,9.52,6,1,1,1,1,8,7,5,95
+S0212,Machine Learning Engineer,B.Sc,Tier 1,Basic,6.13,5,1,1,0,1,9,7,0,71
+S0213,Frontend Developer,B.Sc,Tier 1,Advanced,7.92,3,0,1,0,1,7,7,3,62
+S0214,Data Analyst,MCA,Tier 1,Basic,7.11,2,0,0,1,0,5,5,1,48
+S0215,Data Scientist,B.Sc,Tier 2,Intermediate,8.32,6,2,1,0,1,6,5,3,81
+S0216,Data Analyst,B.Sc,Tier 3,Intermediate,7.29,2,1,1,1,0,8,5,4,70
+S0217,Backend Developer,MCA,Tier 2,Advanced,7.17,6,0,1,1,1,9,9,4,87
+S0218,Frontend Developer,BCA,Tier 3,Basic,6.64,4,1,0,1,1,6,5,1,63
+S0219,Data Scientist,B.Tech,Tier 2,Basic,6.57,5,2,1,1,1,8,6,5,95
+S0220,Machine Learning Engineer,B.Tech,Tier 3,Intermediate,6.32,3,1,1,1,1,8,4,0,55
+S0221,Backend Developer,BCA,Tier 2,Advanced,9.32,5,2,0,1,1,9,10,5,97
+S0222,Data Analyst,MCA,Tier 3,Basic,7.44,4,0,0,1,0,8,10,1,64
+S0223,Data Scientist,B.Sc,Tier 3,Intermediate,8.27,4,2,1,1,1,6,5,3,82
+S0224,Cloud Engineer,BCA,Tier 3,Basic,6.94,6,1,1,1,1,8,8,2,78
+S0225,Full Stack Developer,MCA,Tier 3,Intermediate,6.66,4,0,1,1,1,8,10,3,76
+S0226,Cloud Engineer,BCA,Tier 3,Basic,6.59,5,1,1,0,1,8,6,3,70
+S0227,Data Scientist,B.Tech,Tier 3,Advanced,8.67,5,1,1,0,1,7,8,3,73
+S0228,Machine Learning Engineer,BCA,Tier 3,Intermediate,9.2,4,2,1,1,1,10,9,2,98
+S0229,AI Engineer,BCA,Tier 3,Advanced,8.28,4,1,1,1,1,8,7,3,79
+S0230,Machine Learning Engineer,BCA,Tier 2,Intermediate,7.22,5,1,1,0,1,7,6,4,76
+S0231,Backend Developer,MCA,Tier 2,Intermediate,7.52,4,1,0,1,1,9,5,5,78
+S0232,Data Scientist,B.Sc,Tier 2,Advanced,9.48,5,1,1,1,1,10,6,4,96
+S0233,Full Stack Developer,BCA,Tier 2,Intermediate,8.32,6,2,0,1,1,9,6,5,94
+S0234,Backend Developer,B.Tech,Tier 1,Intermediate,8.99,6,2,1,1,1,9,9,2,100
+S0235,Cloud Engineer,B.Tech,Tier 3,Basic,6.18,3,0,0,1,1,4,6,3,44
+S0236,Data Scientist,B.Tech,Tier 3,Basic,7.28,5,1,1,1,1,10,6,2,87
+S0237,AI Engineer,B.Tech,Tier 1,Advanced,7.07,5,1,1,0,1,7,10,5,79
+S0238,Machine Learning Engineer,MCA,Tier 2,Intermediate,9.99,3,2,1,0,1,8,10,2,80
+S0239,Full Stack Developer,B.Tech,Tier 3,Basic,8.16,6,1,1,1,1,8,5,2,87
+S0240,Full Stack Developer,MCA,Tier 2,Intermediate,7.81,4,1,1,1,1,10,7,0,87
+S0241,Data Scientist,BCA,Tier 3,Intermediate,6.77,5,1,1,0,1,9,7,0,73
+S0242,Full Stack Developer,BCA,Tier 1,Intermediate,9.36,6,0,0,1,1,9,10,3,75
+S0243,Machine Learning Engineer,MCA,Tier 2,Basic,9.79,3,2,1,0,1,8,4,1,71
+S0244,Backend Developer,BCA,Tier 3,Basic,8.47,4,2,1,1,1,6,8,4,90
+S0245,Data Scientist,MCA,Tier 2,Intermediate,6.71,3,1,1,0,1,6,8,3,63
+S0246,Backend Developer,BCA,Tier 1,Basic,8.43,4,0,0,1,1,7,4,3,60
+S0247,Backend Developer,MCA,Tier 2,Intermediate,6.86,6,0,1,1,1,9,8,0,82
+S0248,Data Analyst,B.Sc,Tier 2,Intermediate,7.79,3,2,1,1,0,4,7,0,71
+S0249,Machine Learning Engineer,B.Tech,Tier 2,Intermediate,9.22,6,1,1,0,1,9,5,3,90
+S0250,Machine Learning Engineer,BCA,Tier 3,Basic,6.35,6,1,1,0,1,8,9,4,72
+S0251,AI Engineer,BCA,Tier 2,Intermediate,7.21,6,2,1,1,1,10,8,5,100
+S0252,Machine Learning Engineer,B.Tech,Tier 3,Advanced,8.45,6,1,1,0,1,10,10,1,91
+S0253,Data Analyst,B.Sc,Tier 1,Intermediate,8.32,2,0,1,1,0,6,5,3,61
+S0254,Full Stack Developer,B.Tech,Tier 2,Basic,6.63,5,0,0,1,1,9,8,0,64
+S0255,Frontend Developer,MCA,Tier 3,Basic,8.26,4,2,0,1,1,7,4,4,71
+S0256,Data Scientist,BCA,Tier 3,Advanced,8.55,6,2,1,1,1,7,10,3,99
+S0257,AI Engineer,MCA,Tier 2,Intermediate,9.9,5,1,1,0,1,9,10,3,91
+S0258,Cloud Engineer,MCA,Tier 2,Intermediate,8.85,2,0,1,0,1,7,10,3,64
+S0259,AI Engineer,MCA,Tier 3,Advanced,9.28,3,2,1,0,1,7,6,0,73
+S0260,Full Stack Developer,BCA,Tier 2,Advanced,6.58,4,1,1,1,1,7,10,2,80
+S0261,AI Engineer,B.Sc,Tier 2,Advanced,8.4,3,1,1,0,1,9,6,3,81
+S0262,Backend Developer,B.Tech,Tier 3,Basic,6.83,4,1,0,1,1,6,9,2,68
+S0263,Frontend Developer,B.Tech,Tier 2,Basic,9.08,4,1,1,0,1,4,6,3,68
+S0264,Data Analyst,B.Tech,Tier 3,Basic,7.38,2,1,1,1,1,7,10,0,77
+S0265,Frontend Developer,B.Tech,Tier 1,Intermediate,7.27,6,0,0,0,1,3,5,2,58
+S0266,Data Analyst,B.Sc,Tier 1,Advanced,9.78,2,2,1,1,1,5,5,0,75
+S0267,Cloud Engineer,MCA,Tier 2,Advanced,6.25,3,1,0,0,1,8,10,4,62
+S0268,Cloud Engineer,B.Sc,Tier 1,Basic,8.58,2,2,1,1,1,4,9,0,70
+S0269,Backend Developer,B.Sc,Tier 3,Basic,9.16,4,1,0,1,1,7,10,4,79
+S0270,AI Engineer,B.Tech,Tier 1,Intermediate,9.22,3,2,1,0,1,7,8,1,75
+S0271,AI Engineer,BCA,Tier 2,Basic,7.37,3,2,1,0,1,8,5,0,71
+S0272,AI Engineer,B.Sc,Tier 2,Advanced,7.06,4,1,1,0,1,10,4,2,76
+S0273,Cloud Engineer,MCA,Tier 2,Advanced,7.38,4,2,0,0,1,3,6,4,71
+S0274,Backend Developer,B.Tech,Tier 2,Basic,6.74,5,1,1,1,1,8,7,0,79
+S0275,AI Engineer,BCA,Tier 2,Basic,6.26,3,2,1,0,1,7,8,5,68
+S0276,AI Engineer,B.Tech,Tier 3,Intermediate,9.73,3,2,1,0,1,10,10,3,93
+S0277,Frontend Developer,B.Tech,Tier 1,Basic,9.93,2,2,1,1,1,3,4,4,68
+S0278,Backend Developer,MCA,Tier 2,Advanced,9.93,6,2,0,1,1,10,5,1,93
+S0279,Cloud Engineer,B.Sc,Tier 3,Basic,9.45,6,0,1,0,1,6,9,3,73
+S0280,Cloud Engineer,BCA,Tier 2,Intermediate,6.12,6,0,1,0,1,7,4,2,48
+S0281,Full Stack Developer,MCA,Tier 2,Basic,9.56,6,0,1,1,1,10,8,5,95
+S0282,Machine Learning Engineer,B.Sc,Tier 3,Advanced,6.34,3,2,1,1,1,10,8,0,79
+S0283,AI Engineer,B.Sc,Tier 1,Intermediate,7.83,5,1,1,1,1,9,8,4,95
+S0284,Data Analyst,B.Sc,Tier 3,Advanced,7.63,4,0,1,1,1,5,10,4,78
+S0285,Machine Learning Engineer,B.Sc,Tier 2,Intermediate,9.64,5,2,1,1,1,7,4,3,86
+S0286,Frontend Developer,BCA,Tier 3,Intermediate,9.92,4,0,1,0,1,7,10,1,75
+S0287,Cloud Engineer,BCA,Tier 2,Advanced,7.73,3,1,1,0,1,3,8,2,62
+S0288,Frontend Developer,B.Tech,Tier 1,Basic,6.21,5,2,0,0,1,3,7,5,69
+S0289,Cloud Engineer,MCA,Tier 3,Advanced,6.56,6,1,1,0,1,3,8,4,79
+S0290,Full Stack Developer,MCA,Tier 3,Advanced,9.63,5,1,1,1,1,10,5,5,100
+S0291,Machine Learning Engineer,MCA,Tier 1,Intermediate,7.23,4,1,1,1,1,7,7,4,79
+S0292,Full Stack Developer,B.Tech,Tier 2,Basic,7.51,4,2,0,1,1,9,8,2,76
+S0293,Cloud Engineer,MCA,Tier 1,Basic,8.71,2,1,1,1,1,6,4,1,59
+S0294,Machine Learning Engineer,B.Tech,Tier 3,Intermediate,6.52,3,1,1,0,1,8,6,3,68
+S0295,Data Scientist,MCA,Tier 1,Basic,7.63,5,2,1,1,1,7,9,4,97
+S0296,AI Engineer,BCA,Tier 3,Intermediate,8.62,4,2,1,0,1,8,4,0,70
+S0297,Machine Learning Engineer,B.Sc,Tier 3,Basic,7.7,3,2,1,0,1,7,10,1,73
+S0298,Full Stack Developer,MCA,Tier 1,Basic,8.16,3,0,0,1,1,10,8,3,65
+S0299,Data Analyst,MCA,Tier 2,Basic,6.48,2,1,1,1,1,5,9,3,67
+S0300,Frontend Developer,BCA,Tier 3,Basic,7.01,3,0,1,0,1,5,10,5,66
+S0301,Machine Learning Engineer,BCA,Tier 2,Intermediate,8.19,5,1,1,1,1,7,10,4,85
+S0302,Backend Developer,BCA,Tier 1,Basic,9.37,6,2,1,1,1,8,9,4,100
+S0303,AI Engineer,B.Sc,Tier 2,Basic,9.73,3,2,1,0,1,10,4,0,82
+S0304,Data Analyst,B.Tech,Tier 3,Intermediate,6.67,2,0,1,1,1,8,9,5,75
+S0305,AI Engineer,B.Tech,Tier 3,Advanced,7.48,6,1,1,1,1,7,8,1,79
+S0306,Cloud Engineer,B.Sc,Tier 2,Advanced,7.74,3,0,1,1,1,4,6,2,60
+S0307,Backend Developer,B.Tech,Tier 1,Basic,6.42,6,0,1,1,1,9,8,2,75
+S0308,Machine Learning Engineer,BCA,Tier 2,Intermediate,8.61,4,1,1,0,1,10,4,5,85
+S0309,Full Stack Developer,BCA,Tier 1,Intermediate,6.66,5,0,0,1,1,6,4,2,54
+S0310,Data Analyst,B.Tech,Tier 3,Intermediate,7.54,3,1,1,1,1,4,5,2,69
+S0311,Data Scientist,BCA,Tier 2,Intermediate,6.77,3,1,1,1,1,6,8,5,79
+S0312,Backend Developer,B.Tech,Tier 1,Basic,6.87,6,2,1,1,1,6,10,5,100
+S0313,Full Stack Developer,MCA,Tier 3,Basic,8.14,5,1,1,1,1,8,5,2,84
+S0314,Data Analyst,MCA,Tier 2,Basic,8.11,2,0,0,1,1,6,7,3,62
+S0315,Machine Learning Engineer,BCA,Tier 3,Basic,7.06,5,1,1,1,1,9,4,3,83
+S0316,Machine Learning Engineer,MCA,Tier 3,Advanced,8.45,5,1,1,0,1,7,6,2,73
+S0317,AI Engineer,B.Tech,Tier 2,Basic,9.17,4,2,1,1,1,7,5,3,83
+S0318,AI Engineer,B.Sc,Tier 2,Advanced,9.02,4,2,1,0,1,7,4,5,77
+S0319,Cloud Engineer,B.Sc,Tier 2,Basic,7.28,4,0,1,1,1,5,9,5,76
+S0320,Full Stack Developer,MCA,Tier 1,Advanced,9.17,4,1,1,1,1,7,9,0,82
+S0321,AI Engineer,B.Sc,Tier 2,Advanced,7.17,3,2,1,1,1,9,7,2,88
+S0322,Backend Developer,B.Sc,Tier 3,Intermediate,6.46,4,1,1,1,1,7,8,3,69
+S0323,Data Scientist,B.Sc,Tier 1,Basic,8.86,5,2,1,1,1,8,4,2,86
+S0324,Full Stack Developer,B.Sc,Tier 2,Advanced,7.91,6,1,1,1,1,9,5,4,97
+S0325,Cloud Engineer,MCA,Tier 1,Basic,8.29,5,2,0,1,1,4,6,5,88
+S0326,Data Analyst,B.Sc,Tier 3,Advanced,6.85,5,0,0,1,0,7,9,3,64
+S0327,Data Scientist,B.Sc,Tier 1,Advanced,9.71,4,2,1,0,1,9,9,2,85
+S0328,AI Engineer,BCA,Tier 2,Basic,9.51,6,2,1,1,1,9,9,0,100
+S0329,Cloud Engineer,B.Sc,Tier 2,Advanced,7.67,6,1,0,0,1,3,4,2,53
+S0330,Machine Learning Engineer,B.Sc,Tier 1,Advanced,6.2,3,2,1,1,1,9,8,5,85
+S0331,Data Analyst,MCA,Tier 1,Intermediate,8.3,4,2,1,1,0,4,9,5,85
+S0332,Cloud Engineer,MCA,Tier 1,Intermediate,8.88,2,2,1,1,1,8,5,4,86
+S0333,Full Stack Developer,MCA,Tier 1,Advanced,7.91,3,1,1,1,1,7,6,5,83
+S0334,AI Engineer,B.Tech,Tier 3,Intermediate,9.02,5,1,1,0,1,10,10,1,90
+S0335,Backend Developer,B.Tech,Tier 3,Basic,9.21,4,1,1,1,1,8,4,1,75
+S0336,AI Engineer,B.Tech,Tier 2,Intermediate,8.89,3,2,1,0,1,9,4,1,79
+S0337,Backend Developer,B.Tech,Tier 1,Basic,6.91,3,1,1,1,1,6,5,1,70
+S0338,Data Scientist,MCA,Tier 3,Intermediate,6.28,6,2,1,1,1,6,4,5,79
+S0339,AI Engineer,MCA,Tier 3,Basic,9.12,5,2,1,1,1,10,10,0,100
+S0340,Data Scientist,B.Sc,Tier 2,Basic,8.48,5,2,1,1,1,10,9,2,100
+S0341,Data Analyst,MCA,Tier 1,Advanced,6.77,5,2,0,1,0,8,7,3,76
+S0342,AI Engineer,BCA,Tier 1,Advanced,7.7,6,2,1,1,1,8,10,1,92
+S0343,Data Scientist,B.Sc,Tier 1,Intermediate,8.26,4,1,1,1,1,8,4,1,72
+S0344,Frontend Developer,B.Sc,Tier 3,Intermediate,7.5,5,1,0,0,1,4,9,3,72
+S0345,AI Engineer,B.Tech,Tier 1,Advanced,6.8,6,1,1,1,1,9,9,5,97
+S0346,Cloud Engineer,B.Tech,Tier 1,Intermediate,8.04,5,2,0,0,1,7,8,3,77
+S0347,AI Engineer,B.Tech,Tier 1,Basic,6.57,5,2,1,0,1,7,7,0,78
+S0348,Full Stack Developer,B.Sc,Tier 2,Advanced,6.01,3,1,0,1,1,7,9,2,54
+S0349,Cloud Engineer,MCA,Tier 2,Advanced,6.09,2,1,1,1,1,5,7,5,68
+S0350,Cloud Engineer,B.Tech,Tier 1,Advanced,6.18,3,2,0,1,1,8,8,1,58
+S0351,Full Stack Developer,B.Sc,Tier 1,Advanced,6.54,3,1,1,1,1,6,9,3,76
+S0352,Full Stack Developer,B.Sc,Tier 2,Advanced,7.31,4,0,1,1,1,7,6,2,73
+S0353,Data Scientist,MCA,Tier 2,Intermediate,8.0,3,1,1,1,1,7,6,0,73
+S0354,Full Stack Developer,B.Sc,Tier 2,Intermediate,9.67,5,2,1,1,1,8,6,5,100
+S0355,Frontend Developer,BCA,Tier 3,Advanced,6.85,6,1,0,1,1,5,4,4,68
+S0356,Full Stack Developer,MCA,Tier 2,Intermediate,9.03,3,1,1,1,1,8,10,4,87
+S0357,Data Scientist,B.Tech,Tier 1,Intermediate,8.41,4,1,1,0,1,10,7,4,82
+S0358,Frontend Developer,B.Tech,Tier 2,Advanced,9.49,4,1,0,0,1,6,5,3,64
+S0359,AI Engineer,MCA,Tier 2,Advanced,9.58,4,1,1,0,1,9,8,2,86
+S0360,Full Stack Developer,MCA,Tier 3,Advanced,8.84,3,0,1,1,1,8,5,3,75
+S0361,Data Analyst,MCA,Tier 2,Basic,8.75,4,2,0,1,1,4,5,2,69
+S0362,Cloud Engineer,B.Tech,Tier 3,Basic,8.51,2,2,1,1,1,7,4,4,78
+S0363,Backend Developer,MCA,Tier 1,Intermediate,6.46,3,0,1,1,1,8,7,3,61
+S0364,Machine Learning Engineer,MCA,Tier 3,Intermediate,8.58,6,2,1,1,1,9,4,4,100
+S0365,AI Engineer,B.Tech,Tier 3,Intermediate,7.27,3,2,1,1,1,8,10,0,78
+S0366,AI Engineer,BCA,Tier 2,Advanced,8.8,4,2,1,1,1,8,8,0,83
+S0367,Machine Learning Engineer,MCA,Tier 3,Advanced,7.97,3,2,1,1,1,7,10,2,79
+S0368,AI Engineer,B.Tech,Tier 1,Basic,8.36,3,2,1,1,1,7,9,4,85
+S0369,Backend Developer,B.Sc,Tier 2,Advanced,6.71,6,0,0,1,1,10,4,4,68
+S0370,Data Scientist,BCA,Tier 3,Basic,8.38,5,1,1,0,1,8,8,4,78
+S0371,Frontend Developer,B.Sc,Tier 3,Basic,6.59,6,1,1,0,1,6,4,2,64
+S0372,Frontend Developer,MCA,Tier 3,Intermediate,7.36,6,1,0,1,1,4,7,4,78
+S0373,Backend Developer,B.Sc,Tier 3,Basic,7.22,4,0,1,1,1,9,5,4,79
+S0374,Full Stack Developer,B.Sc,Tier 2,Advanced,8.98,5,2,1,1,1,10,7,5,100
+S0375,AI Engineer,BCA,Tier 1,Intermediate,7.89,4,2,1,1,1,8,6,4,87
+S0376,Full Stack Developer,B.Sc,Tier 2,Advanced,7.85,6,2,1,1,1,8,7,2,99
+S0377,Machine Learning Engineer,MCA,Tier 2,Intermediate,8.29,4,1,1,0,1,7,4,4,70
+S0378,Frontend Developer,MCA,Tier 2,Intermediate,8.74,4,0,1,0,1,5,7,0,62
+S0379,Machine Learning Engineer,B.Tech,Tier 1,Advanced,9.48,4,1,1,1,1,7,6,1,77
+S0380,Full Stack Developer,MCA,Tier 3,Intermediate,7.4,3,2,0,1,1,6,5,3,68
+S0381,AI Engineer,B.Tech,Tier 2,Advanced,8.7,4,1,1,1,1,7,9,4,83
+S0382,Cloud Engineer,B.Tech,Tier 1,Advanced,7.93,2,0,1,1,1,8,5,2,61
+S0383,Data Scientist,B.Sc,Tier 1,Basic,6.01,6,2,1,1,1,8,10,1,85
+S0384,Full Stack Developer,MCA,Tier 1,Advanced,6.57,4,2,1,1,1,10,10,4,99
+S0385,Frontend Developer,MCA,Tier 1,Advanced,6.82,2,2,0,0,1,6,9,0,61
+S0386,Data Analyst,B.Tech,Tier 1,Advanced,7.61,4,0,0,1,0,8,6,4,60
+S0387,AI Engineer,B.Sc,Tier 1,Advanced,7.58,4,2,1,1,1,7,10,1,80
+S0388,Backend Developer,B.Sc,Tier 3,Advanced,6.27,4,1,1,1,1,7,4,5,67
+S0389,Cloud Engineer,B.Sc,Tier 1,Intermediate,6.46,5,2,1,1,1,7,7,3,78
+S0390,Data Analyst,B.Tech,Tier 1,Basic,7.45,3,0,0,1,1,8,7,5,66
+S0391,Data Analyst,BCA,Tier 1,Intermediate,9.58,2,1,1,1,0,8,4,3,63
+S0392,Full Stack Developer,B.Sc,Tier 3,Advanced,7.45,3,0,0,1,1,10,9,0,61
+S0393,Machine Learning Engineer,B.Sc,Tier 2,Advanced,9.65,5,2,1,1,1,7,7,3,92
+S0394,Machine Learning Engineer,MCA,Tier 1,Advanced,9.54,6,2,1,0,1,8,10,4,97
+S0395,Machine Learning Engineer,BCA,Tier 1,Basic,6.05,5,2,1,0,1,8,9,2,74
+S0396,Full Stack Developer,MCA,Tier 2,Basic,8.12,6,1,0,1,1,8,7,3,76
+S0397,Data Analyst,MCA,Tier 1,Intermediate,9.25,3,0,1,1,0,6,5,1,62
+S0398,Cloud Engineer,B.Sc,Tier 1,Advanced,7.9,3,0,1,0,1,3,10,4,67
+S0399,Backend Developer,B.Tech,Tier 3,Intermediate,9.99,3,1,0,1,1,7,5,5,76
+S0400,Data Analyst,B.Tech,Tier 3,Advanced,8.92,4,2,1,1,0,7,9,5,89
+S0401,Machine Learning Engineer,BCA,Tier 1,Intermediate,9.08,6,1,1,1,1,7,6,2,82
+S0402,Full Stack Developer,BCA,Tier 3,Advanced,6.96,5,0,1,1,1,9,9,2,84
+S0403,Frontend Developer,B.Sc,Tier 3,Advanced,8.94,5,1,1,0,1,5,9,4,85
+S0404,AI Engineer,B.Tech,Tier 3,Intermediate,7.08,6,1,1,0,1,8,10,0,75
+S0405,Data Analyst,B.Sc,Tier 1,Advanced,8.06,2,0,1,1,0,6,4,4,55
+S0406,Cloud Engineer,BCA,Tier 1,Advanced,7.3,2,1,0,0,1,5,9,3,56
+S0407,Data Scientist,B.Tech,Tier 1,Intermediate,6.18,6,1,1,1,1,8,7,2,73
+S0408,Data Scientist,B.Sc,Tier 3,Basic,7.11,4,2,1,1,1,7,8,0,81
+S0409,Machine Learning Engineer,B.Tech,Tier 3,Advanced,8.63,4,2,1,0,1,10,10,3,93
+S0410,Full Stack Developer,MCA,Tier 2,Intermediate,7.68,5,0,1,1,1,6,4,3,70
+S0411,Machine Learning Engineer,MCA,Tier 1,Basic,8.31,3,2,1,1,1,8,8,3,82
+S0412,Cloud Engineer,B.Tech,Tier 1,Advanced,6.84,4,2,1,0,1,3,10,3,73
+S0413,Frontend Developer,BCA,Tier 3,Basic,7.39,6,1,0,1,1,3,4,0,60
+S0414,Backend Developer,MCA,Tier 1,Intermediate,8.02,5,0,1,1,1,7,10,0,75
+S0415,Machine Learning Engineer,B.Sc,Tier 2,Basic,9.07,3,2,1,0,1,7,6,4,80
+S0416,Frontend Developer,MCA,Tier 2,Basic,9.21,6,0,0,0,1,6,7,2,67
+S0417,Frontend Developer,MCA,Tier 2,Basic,6.45,5,0,1,1,1,7,7,1,62
+S0418,Full Stack Developer,BCA,Tier 1,Advanced,9.74,6,0,0,1,1,7,10,2,72
+S0419,AI Engineer,MCA,Tier 2,Advanced,8.73,5,2,1,1,1,9,8,3,100
+S0420,Full Stack Developer,MCA,Tier 1,Basic,8.93,5,1,0,1,1,8,6,3,74
+S0421,Frontend Developer,BCA,Tier 3,Intermediate,9.26,3,0,1,0,1,6,8,4,66
+S0422,AI Engineer,B.Tech,Tier 1,Advanced,7.67,3,1,1,0,1,8,10,1,70
+S0423,Frontend Developer,BCA,Tier 1,Basic,9.88,5,2,0,1,1,8,10,3,96
+S0424,AI Engineer,MCA,Tier 2,Basic,8.77,4,2,1,1,1,9,9,4,100
+S0425,Machine Learning Engineer,B.Sc,Tier 3,Intermediate,9.23,5,2,1,1,1,9,8,1,100
+S0426,Frontend Developer,B.Tech,Tier 1,Advanced,8.58,5,1,1,0,1,7,4,1,64
+S0427,Data Analyst,B.Tech,Tier 2,Advanced,8.06,4,2,0,1,1,4,4,0,60
+S0428,AI Engineer,MCA,Tier 2,Advanced,6.38,5,1,1,0,1,7,7,3,63
+S0429,Cloud Engineer,MCA,Tier 2,Advanced,6.46,6,2,1,0,1,3,8,1,69
+S0430,Cloud Engineer,MCA,Tier 1,Advanced,9.47,4,2,1,1,1,7,4,5,87
+S0431,AI Engineer,B.Tech,Tier 2,Intermediate,7.91,6,2,1,0,1,8,4,2,81
+S0432,Data Scientist,MCA,Tier 3,Basic,8.53,4,2,1,0,1,9,10,5,90
+S0433,Data Analyst,B.Tech,Tier 2,Intermediate,8.81,3,2,1,1,1,8,6,5,87
+S0434,Data Scientist,B.Sc,Tier 2,Advanced,7.79,6,1,1,1,1,7,10,0,84
+S0435,Machine Learning Engineer,MCA,Tier 2,Advanced,8.84,3,1,1,0,1,8,9,5,79
+S0436,Data Analyst,BCA,Tier 3,Advanced,9.95,3,0,0,1,1,5,6,2,62
+S0437,Full Stack Developer,BCA,Tier 1,Advanced,8.52,3,0,1,1,1,9,4,0,71
+S0438,Data Analyst,B.Sc,Tier 1,Basic,6.34,4,0,1,1,1,8,4,5,55
+S0439,Frontend Developer,B.Sc,Tier 1,Basic,6.0,6,2,1,1,1,8,5,0,76
+S0440,Data Analyst,B.Sc,Tier 2,Basic,6.74,3,1,0,1,0,7,5,4,62
+S0441,Full Stack Developer,BCA,Tier 2,Advanced,9.53,6,1,1,1,1,7,8,5,96
+S0442,Frontend Developer,B.Tech,Tier 2,Basic,9.08,3,1,0,1,1,8,6,1,67
+S0443,Cloud Engineer,B.Sc,Tier 1,Basic,6.35,5,2,0,1,1,7,8,5,82
+S0444,AI Engineer,MCA,Tier 2,Intermediate,8.8,4,2,1,1,1,10,4,4,95
+S0445,Data Analyst,MCA,Tier 1,Intermediate,8.56,4,2,1,1,0,6,8,0,78
+S0446,Frontend Developer,B.Sc,Tier 3,Basic,6.72,5,1,1,0,1,5,4,5,66
+S0447,Cloud Engineer,MCA,Tier 1,Advanced,6.0,3,1,1,0,1,6,6,0,48
+S0448,Data Scientist,MCA,Tier 2,Basic,6.16,5,1,1,0,1,9,4,1,56
+S0449,AI Engineer,B.Sc,Tier 2,Advanced,7.53,4,1,1,0,1,7,4,3,64
+S0450,Frontend Developer,MCA,Tier 2,Basic,7.24,5,0,0,0,1,4,6,0,56
+S0451,Data Scientist,BCA,Tier 1,Intermediate,6.81,6,1,1,1,1,7,9,5,89
+S0452,Machine Learning Engineer,MCA,Tier 2,Basic,9.86,3,1,1,0,1,7,9,0,71
+S0453,Machine Learning Engineer,BCA,Tier 2,Advanced,8.44,5,2,1,1,1,7,10,5,96
+S0454,Data Scientist,B.Sc,Tier 1,Advanced,8.75,4,2,1,0,1,6,8,5,80
+S0455,Data Scientist,B.Sc,Tier 2,Basic,8.43,4,1,1,1,1,6,6,5,83
+S0456,Data Analyst,BCA,Tier 3,Basic,8.44,5,1,1,1,0,5,10,2,79
+S0457,Full Stack Developer,BCA,Tier 3,Basic,7.4,4,0,1,1,1,9,5,2,79
+S0458,Cloud Engineer,BCA,Tier 1,Basic,8.95,5,1,0,0,1,6,9,1,64
+S0459,Full Stack Developer,BCA,Tier 1,Basic,8.44,4,0,1,1,1,7,6,1,74
+S0460,Frontend Developer,B.Sc,Tier 3,Advanced,9.07,5,0,0,0,1,5,9,4,72
+S0461,Full Stack Developer,B.Tech,Tier 3,Intermediate,8.81,6,2,1,1,1,7,6,2,99
+S0462,Cloud Engineer,BCA,Tier 1,Basic,9.79,3,0,0,1,1,7,8,1,59
+S0463,Full Stack Developer,BCA,Tier 3,Advanced,6.47,4,1,0,1,1,9,8,5,66
+S0464,Machine Learning Engineer,B.Sc,Tier 3,Basic,9.92,5,1,1,1,1,8,8,3,85
+S0465,Frontend Developer,MCA,Tier 1,Basic,9.2,5,1,1,1,1,7,5,2,77
+S0466,Data Analyst,B.Tech,Tier 2,Advanced,8.9,2,0,0,1,0,4,9,0,57
+S0467,AI Engineer,BCA,Tier 2,Advanced,9.25,5,2,1,0,1,8,7,5,94
+S0468,Data Scientist,B.Tech,Tier 1,Intermediate,9.36,4,1,1,1,1,9,9,1,89
+S0469,Cloud Engineer,BCA,Tier 2,Intermediate,8.91,4,2,0,0,1,8,5,3,69
+S0470,Frontend Developer,B.Sc,Tier 2,Advanced,8.14,6,1,0,0,1,7,8,4,82
+S0471,Data Analyst,B.Tech,Tier 2,Basic,6.69,5,2,1,1,1,6,6,5,91
+S0472,Cloud Engineer,B.Tech,Tier 2,Intermediate,7.52,6,1,1,0,1,6,4,2,64
+S0473,Backend Developer,B.Sc,Tier 1,Intermediate,8.02,6,0,1,1,1,6,8,1,77
+S0474,Data Analyst,B.Sc,Tier 1,Basic,6.45,4,1,0,1,1,8,4,2,49
+S0475,Data Analyst,B.Tech,Tier 3,Basic,7.53,4,2,0,1,1,5,6,1,69
+S0476,Backend Developer,B.Sc,Tier 3,Advanced,9.68,5,2,1,1,1,6,10,1,95
+S0477,Cloud Engineer,B.Tech,Tier 1,Intermediate,8.85,5,1,0,0,1,3,5,3,60
+S0478,Frontend Developer,B.Sc,Tier 3,Basic,6.62,4,2,0,0,1,5,6,1,63
+S0479,Backend Developer,B.Tech,Tier 3,Basic,9.92,4,1,0,1,1,8,4,3,70
+S0480,Machine Learning Engineer,MCA,Tier 2,Basic,8.91,6,2,1,0,1,10,9,0,100
+S0481,Machine Learning Engineer,BCA,Tier 3,Intermediate,7.29,6,2,1,0,1,7,6,1,83
+S0482,Cloud Engineer,B.Tech,Tier 3,Basic,9.31,6,1,0,0,1,4,8,1,64
+S0483,Machine Learning Engineer,MCA,Tier 3,Intermediate,8.71,6,1,1,0,1,7,6,3,77
+S0484,Frontend Developer,MCA,Tier 2,Advanced,6.59,3,2,0,1,1,3,9,0,66
+S0485,Backend Developer,B.Sc,Tier 1,Basic,9.77,5,2,0,1,1,7,8,0,86
+S0486,Full Stack Developer,MCA,Tier 2,Intermediate,6.92,6,1,0,1,1,7,9,0,71
+S0487,Machine Learning Engineer,B.Tech,Tier 2,Intermediate,8.31,5,1,1,0,1,10,10,5,95
+S0488,Data Analyst,BCA,Tier 2,Basic,9.1,2,1,1,1,1,6,9,0,77
+S0489,Backend Developer,B.Tech,Tier 1,Intermediate,6.86,4,1,1,1,1,7,9,1,77
+S0490,Backend Developer,B.Sc,Tier 2,Intermediate,7.2,3,0,0,1,1,8,9,5,66
+S0491,Frontend Developer,B.Sc,Tier 2,Intermediate,9.54,6,1,0,0,1,7,7,4,79
+S0492,AI Engineer,MCA,Tier 1,Basic,7.13,6,1,1,1,1,10,8,3,94
+S0493,Machine Learning Engineer,B.Tech,Tier 3,Advanced,8.6,3,2,1,0,1,7,4,3,69
+S0494,Data Analyst,BCA,Tier 2,Advanced,9.03,3,2,0,1,1,5,4,2,62
+S0495,Data Analyst,BCA,Tier 1,Advanced,7.63,5,0,0,1,0,5,6,0,55
+S0496,Cloud Engineer,B.Sc,Tier 1,Advanced,7.71,3,2,1,0,1,6,4,2,62
+S0497,Data Scientist,MCA,Tier 1,Intermediate,8.95,3,2,1,0,1,6,9,5,78
+S0498,AI Engineer,B.Sc,Tier 1,Intermediate,7.13,5,1,1,0,1,7,9,4,77
+S0499,Full Stack Developer,MCA,Tier 1,Basic,7.68,4,2,0,1,1,7,9,1,73
+S0500,Full Stack Developer,MCA,Tier 3,Intermediate,6.91,5,2,1,1,1,10,4,1,93
+S0501,Cloud Engineer,B.Tech,Tier 2,Advanced,6.54,5,2,0,1,1,8,5,0,71
+S0502,Frontend Developer,MCA,Tier 3,Advanced,6.98,2,0,1,1,1,3,9,4,63
+S0503,Data Analyst,MCA,Tier 1,Basic,8.12,2,1,1,1,0,4,9,1,70
+S0504,Data Scientist,MCA,Tier 2,Intermediate,9.73,6,1,1,1,1,10,10,1,97
+S0505,Data Analyst,B.Sc,Tier 1,Advanced,6.37,5,1,0,1,0,4,8,4,60
+S0506,Frontend Developer,B.Sc,Tier 3,Intermediate,8.58,5,1,0,1,1,4,8,5,83
+S0507,AI Engineer,MCA,Tier 1,Basic,9.42,6,2,1,0,1,9,8,0,99
+S0508,Backend Developer,B.Sc,Tier 1,Advanced,6.98,3,0,0,1,1,6,4,3,53
+S0509,Data Scientist,BCA,Tier 3,Advanced,7.4,5,2,1,1,1,8,8,0,90
+S0510,Full Stack Developer,BCA,Tier 1,Basic,6.56,5,1,1,1,1,9,10,3,90
+S0511,Backend Developer,B.Tech,Tier 1,Intermediate,8.87,5,0,0,1,1,7,7,4,71
+S0512,Data Analyst,MCA,Tier 2,Basic,7.7,3,0,1,1,1,4,5,4,66
+S0513,Frontend Developer,BCA,Tier 3,Intermediate,7.75,6,1,0,1,1,8,8,0,81
+S0514,Cloud Engineer,B.Sc,Tier 2,Intermediate,8.7,2,0,1,0,1,3,10,0,54
+S0515,Data Analyst,MCA,Tier 1,Basic,8.37,5,2,1,1,0,8,7,5,92
+S0516,Backend Developer,B.Sc,Tier 3,Basic,9.22,4,0,1,1,1,7,6,4,76
+S0517,Data Analyst,MCA,Tier 3,Intermediate,7.42,3,1,0,1,1,4,5,1,60
+S0518,Full Stack Developer,B.Tech,Tier 1,Basic,7.21,5,2,1,1,1,6,9,1,92
+S0519,AI Engineer,B.Tech,Tier 3,Basic,7.14,5,1,1,1,1,10,6,1,89
+S0520,Data Analyst,B.Tech,Tier 1,Basic,6.32,5,1,0,1,1,5,6,2,57
+S0521,AI Engineer,BCA,Tier 3,Intermediate,9.7,5,2,1,0,1,8,9,4,94
+S0522,Data Scientist,B.Sc,Tier 3,Intermediate,10.0,5,1,1,0,1,9,6,0,78
+S0523,Machine Learning Engineer,B.Sc,Tier 2,Intermediate,9.08,4,2,1,1,1,8,6,1,83
+S0524,AI Engineer,BCA,Tier 2,Advanced,8.53,3,1,1,0,1,10,4,1,76
+S0525,Cloud Engineer,MCA,Tier 1,Basic,8.4,6,2,0,0,1,4,5,3,74
+S0526,Data Scientist,B.Sc,Tier 3,Intermediate,6.35,5,2,1,0,1,10,8,0,76
+S0527,Data Scientist,BCA,Tier 2,Advanced,7.54,6,1,1,0,1,10,4,2,72
+S0528,Cloud Engineer,B.Sc,Tier 1,Basic,6.03,2,1,0,0,1,5,6,5,54
+S0529,Full Stack Developer,BCA,Tier 3,Basic,9.12,3,0,0,1,1,7,5,4,62
+S0530,Data Scientist,MCA,Tier 2,Advanced,9.19,3,2,1,1,1,7,4,3,76
+S0531,AI Engineer,BCA,Tier 2,Intermediate,9.61,6,1,1,1,1,10,6,5,100
+S0532,Data Analyst,BCA,Tier 1,Basic,7.74,3,0,1,1,0,4,9,0,65
+S0533,Data Analyst,B.Tech,Tier 1,Advanced,9.13,2,0,0,1,0,8,9,5,66
+S0534,Data Analyst,MCA,Tier 1,Advanced,9.81,4,1,1,1,1,5,6,5,83
+S0535,Machine Learning Engineer,B.Sc,Tier 3,Intermediate,6.85,6,2,1,0,1,7,7,3,84
+S0536,Full Stack Developer,B.Sc,Tier 1,Advanced,6.64,3,2,1,1,1,7,7,4,86
+S0537,Data Analyst,B.Tech,Tier 1,Intermediate,9.69,4,1,1,1,1,5,6,3,78
+S0538,Data Analyst,B.Sc,Tier 3,Advanced,7.37,3,2,1,1,1,5,6,5,82
+S0539,Cloud Engineer,B.Sc,Tier 1,Advanced,7.26,6,2,1,0,1,4,10,1,81
+S0540,Data Scientist,B.Tech,Tier 3,Advanced,7.99,3,2,1,1,1,7,10,5,90
+S0541,Data Analyst,B.Sc,Tier 3,Intermediate,9.73,2,1,0,1,0,4,5,4,63
+S0542,AI Engineer,B.Tech,Tier 3,Advanced,7.74,6,1,1,0,1,8,8,5,83
+S0543,Backend Developer,B.Tech,Tier 3,Intermediate,7.18,4,1,1,1,1,8,10,3,81
+S0544,Backend Developer,B.Tech,Tier 2,Advanced,6.35,5,1,1,1,1,10,4,2,72
+S0545,Frontend Developer,MCA,Tier 2,Intermediate,8.93,3,2,1,0,1,6,6,3,71
+S0546,Cloud Engineer,B.Tech,Tier 2,Intermediate,8.22,2,2,1,0,1,3,10,3,71
+S0547,AI Engineer,MCA,Tier 3,Intermediate,8.36,4,2,1,0,1,8,8,3,80
+S0548,Cloud Engineer,B.Sc,Tier 1,Intermediate,6.66,3,0,1,0,1,6,7,4,64
+S0549,Backend Developer,MCA,Tier 1,Basic,9.59,5,0,1,1,1,8,7,1,79
+S0550,Frontend Developer,MCA,Tier 2,Intermediate,7.76,4,1,0,1,1,7,9,3,77
+S0551,Data Scientist,MCA,Tier 1,Intermediate,6.47,6,1,1,0,1,7,6,3,61
+S0552,Frontend Developer,MCA,Tier 2,Basic,9.5,6,1,1,0,1,5,9,2,84
+S0553,Frontend Developer,B.Sc,Tier 3,Advanced,6.71,6,0,0,1,1,5,8,1,72
+S0554,AI Engineer,MCA,Tier 1,Advanced,8.72,4,1,1,0,1,8,4,1,66
+S0555,AI Engineer,B.Tech,Tier 1,Advanced,6.21,5,1,1,1,1,10,8,1,80
+S0556,Machine Learning Engineer,BCA,Tier 2,Advanced,8.19,3,2,1,1,1,10,4,4,91
+S0557,Data Analyst,B.Tech,Tier 3,Intermediate,7.66,3,2,1,1,0,5,5,5,76
+S0558,Cloud Engineer,B.Sc,Tier 1,Advanced,8.84,6,0,1,0,1,6,6,0,63
+S0559,Data Scientist,MCA,Tier 1,Advanced,8.78,3,1,1,1,1,6,6,4,80
+S0560,Cloud Engineer,B.Sc,Tier 2,Advanced,6.62,5,2,1,1,1,3,10,3,85
+S0561,Data Analyst,MCA,Tier 3,Basic,9.72,5,0,1,1,1,8,6,0,74
+S0562,Cloud Engineer,B.Sc,Tier 1,Advanced,7.93,5,1,0,0,1,3,10,4,73
+S0563,Data Scientist,BCA,Tier 2,Intermediate,9.36,3,1,1,0,1,6,4,4,63
+S0564,Frontend Developer,B.Sc,Tier 3,Advanced,6.04,6,0,1,1,1,8,4,4,59
+S0565,Frontend Developer,MCA,Tier 1,Intermediate,7.63,3,2,0,0,1,4,10,5,73
+S0566,AI Engineer,B.Sc,Tier 2,Advanced,6.73,5,1,1,0,1,10,7,2,84
+S0567,Data Analyst,MCA,Tier 1,Intermediate,7.33,3,0,1,1,0,6,8,3,67
+S0568,Machine Learning Engineer,B.Sc,Tier 1,Intermediate,8.61,3,1,1,0,1,8,9,5,78
+S0569,Backend Developer,B.Sc,Tier 3,Advanced,6.73,6,0,1,1,1,8,5,4,79
+S0570,Full Stack Developer,B.Sc,Tier 3,Basic,9.65,6,2,1,1,1,7,7,3,100
+S0571,Frontend Developer,BCA,Tier 2,Basic,8.3,6,0,1,0,1,3,9,2,75
+S0572,AI Engineer,MCA,Tier 2,Advanced,9.32,3,1,1,0,1,9,9,2,84
+S0573,Data Scientist,B.Sc,Tier 1,Basic,8.38,3,2,1,0,1,7,6,4,75
+S0574,Cloud Engineer,B.Sc,Tier 2,Advanced,7.76,6,2,1,0,1,6,10,5,99
+S0575,Data Analyst,B.Tech,Tier 2,Advanced,8.76,2,2,1,1,0,6,7,2,75
+S0576,Cloud Engineer,B.Tech,Tier 1,Intermediate,7.78,2,0,0,0,1,3,5,1,41
+S0577,Machine Learning Engineer,MCA,Tier 2,Intermediate,7.13,6,1,1,0,1,10,7,1,87
+S0578,Frontend Developer,B.Sc,Tier 3,Basic,9.25,5,0,1,1,1,3,10,5,83
+S0579,Backend Developer,MCA,Tier 3,Advanced,6.75,6,0,1,1,1,8,4,4,73
+S0580,Machine Learning Engineer,BCA,Tier 2,Advanced,8.0,4,2,1,0,1,10,4,2,83
+S0581,Frontend Developer,B.Tech,Tier 2,Advanced,6.54,4,2,1,0,1,5,6,4,74
+S0582,AI Engineer,BCA,Tier 3,Advanced,6.91,4,1,1,1,1,8,4,0,67
+S0583,Machine Learning Engineer,B.Tech,Tier 2,Basic,9.43,3,2,1,1,1,7,10,1,81
+S0584,Data Analyst,B.Tech,Tier 2,Basic,8.82,5,0,1,1,0,6,10,1,74
+S0585,Backend Developer,B.Sc,Tier 2,Advanced,7.15,5,1,0,1,1,10,8,5,83
+S0586,Data Analyst,MCA,Tier 1,Advanced,8.05,4,1,1,1,0,5,10,5,83
+S0587,Backend Developer,BCA,Tier 2,Basic,7.55,5,1,1,1,1,6,7,5,85
+S0588,Backend Developer,MCA,Tier 2,Intermediate,8.38,4,2,0,1,1,9,9,1,80
+S0589,Data Scientist,B.Tech,Tier 3,Advanced,7.45,3,2,1,0,1,7,7,0,67
+S0590,AI Engineer,B.Sc,Tier 1,Basic,6.75,3,2,1,0,1,7,5,4,74
+S0591,Frontend Developer,B.Tech,Tier 1,Advanced,8.04,6,2,0,0,1,7,8,5,93
+S0592,Backend Developer,BCA,Tier 1,Basic,6.18,4,1,1,1,1,10,8,2,76
+S0593,Backend Developer,MCA,Tier 2,Basic,8.43,4,0,1,1,1,7,8,1,73
+S0594,AI Engineer,BCA,Tier 2,Intermediate,6.77,6,1,1,0,1,7,5,1,71
+S0595,Cloud Engineer,BCA,Tier 1,Advanced,8.59,6,1,1,1,1,5,4,5,82
+S0596,Machine Learning Engineer,BCA,Tier 2,Intermediate,7.81,5,2,1,0,1,10,7,4,100
+S0597,Full Stack Developer,MCA,Tier 2,Basic,6.93,3,2,1,1,1,8,8,2,84
+S0598,Frontend Developer,B.Tech,Tier 3,Intermediate,9.38,4,0,1,1,1,4,5,2,66
+S0599,Full Stack Developer,B.Tech,Tier 3,Basic,8.35,6,1,0,1,1,8,5,3,76
+S0600,Machine Learning Engineer,MCA,Tier 1,Intermediate,8.54,4,2,1,1,1,7,5,3,82
+S0601,Backend Developer,MCA,Tier 2,Basic,9.61,3,2,1,1,1,9,6,1,90
+S0602,Data Scientist,MCA,Tier 2,Intermediate,8.4,6,1,1,1,1,7,7,4,89
+S0603,Backend Developer,MCA,Tier 3,Intermediate,6.88,5,1,0,1,1,8,9,4,79
+S0604,Cloud Engineer,B.Tech,Tier 3,Advanced,7.21,5,0,1,1,1,8,10,0,68
+S0605,AI Engineer,MCA,Tier 3,Intermediate,10.0,4,1,1,0,1,7,10,5,82
+S0606,Cloud Engineer,B.Sc,Tier 3,Intermediate,8.43,3,2,0,1,1,5,5,2,66
+S0607,Backend Developer,MCA,Tier 3,Basic,8.33,6,1,0,1,1,10,6,5,87
+S0608,Data Analyst,BCA,Tier 3,Basic,6.32,3,0,1,1,0,5,9,3,59
+S0609,Frontend Developer,B.Sc,Tier 2,Basic,8.76,4,2,1,1,1,8,10,2,90
+S0610,Full Stack Developer,MCA,Tier 1,Intermediate,6.95,5,0,0,1,1,6,6,2,61
+S0611,AI Engineer,BCA,Tier 3,Advanced,7.47,6,1,1,0,1,10,9,2,89
+S0612,Data Analyst,B.Sc,Tier 3,Advanced,6.32,3,0,1,1,0,4,8,3,56
+S0613,Data Analyst,MCA,Tier 2,Intermediate,8.64,2,1,1,1,1,7,8,3,78
+S0614,Full Stack Developer,MCA,Tier 2,Intermediate,7.89,5,2,1,1,1,6,6,4,98
+S0615,AI Engineer,MCA,Tier 1,Basic,9.81,5,1,1,1,1,10,8,5,100
+S0616,Backend Developer,B.Tech,Tier 1,Advanced,6.02,6,0,1,1,1,9,4,5,70
+S0617,AI Engineer,B.Tech,Tier 1,Advanced,6.44,5,1,1,0,1,7,8,3,63
+S0618,AI Engineer,MCA,Tier 3,Advanced,6.13,6,1,1,1,1,9,5,0,78
+S0619,Frontend Developer,B.Tech,Tier 1,Intermediate,9.51,2,2,0,1,1,8,8,3,74
+S0620,Frontend Developer,MCA,Tier 2,Basic,6.85,5,0,1,1,1,5,7,1,68
+S0621,Machine Learning Engineer,BCA,Tier 3,Basic,7.11,3,2,1,0,1,8,10,2,75
+S0622,Cloud Engineer,B.Tech,Tier 3,Intermediate,8.42,6,2,1,1,1,5,10,5,100
+S0623,Full Stack Developer,B.Sc,Tier 3,Advanced,9.02,5,0,0,1,1,7,6,5,69
+S0624,Data Scientist,BCA,Tier 2,Advanced,8.84,5,2,1,0,1,8,6,2,82
+S0625,Machine Learning Engineer,B.Tech,Tier 3,Advanced,7.11,3,1,1,0,1,10,7,3,81
+S0626,Data Scientist,MCA,Tier 3,Intermediate,9.3,6,1,1,0,1,7,5,0,71
+S0627,AI Engineer,B.Tech,Tier 1,Basic,7.69,6,2,1,0,1,9,7,2,97
+S0628,Frontend Developer,BCA,Tier 2,Basic,6.55,5,1,1,0,1,8,9,1,78
+S0629,Cloud Engineer,B.Tech,Tier 2,Advanced,7.08,2,0,0,0,1,8,4,5,51
+S0630,Machine Learning Engineer,MCA,Tier 3,Basic,7.81,3,1,1,1,1,7,8,5,79
+S0631,Data Scientist,BCA,Tier 3,Intermediate,9.1,5,1,1,1,1,8,6,1,83
+S0632,Full Stack Developer,B.Sc,Tier 2,Intermediate,6.67,5,1,0,1,1,10,9,3,75
+S0633,Machine Learning Engineer,B.Tech,Tier 1,Advanced,9.48,6,2,1,1,1,9,10,3,100
+S0634,Frontend Developer,B.Sc,Tier 2,Advanced,8.22,5,0,1,1,1,5,10,0,78
+S0635,Machine Learning Engineer,B.Tech,Tier 2,Basic,6.58,5,2,1,0,1,10,10,5,100
+S0636,Backend Developer,B.Sc,Tier 3,Basic,8.25,3,0,1,1,1,6,4,1,61
+S0637,Backend Developer,B.Tech,Tier 1,Basic,7.46,6,2,0,1,1,7,9,5,94
+S0638,Frontend Developer,B.Sc,Tier 2,Intermediate,9.66,5,0,0,0,1,4,8,2,68
+S0639,AI Engineer,B.Tech,Tier 1,Basic,6.25,3,2,1,0,1,9,9,0,72
+S0640,AI Engineer,BCA,Tier 3,Basic,7.81,6,2,1,0,1,8,9,4,93
+S0641,Machine Learning Engineer,MCA,Tier 3,Intermediate,8.35,5,1,1,1,1,8,7,1,80
+S0642,Backend Developer,B.Sc,Tier 3,Advanced,6.66,5,0,1,1,1,7,8,3,75
+S0643,Frontend Developer,B.Tech,Tier 3,Basic,8.63,4,0,0,1,1,7,5,5,66
+S0644,Backend Developer,B.Tech,Tier 2,Advanced,8.17,5,0,0,1,1,7,4,5,65
+S0645,Machine Learning Engineer,B.Tech,Tier 2,Advanced,8.39,3,2,1,0,1,7,4,3,68
+S0646,Machine Learning Engineer,B.Tech,Tier 1,Advanced,6.94,6,1,1,1,1,9,7,5,96
+S0647,Backend Developer,MCA,Tier 1,Intermediate,6.13,5,1,1,1,1,10,10,5,86
+S0648,Frontend Developer,B.Sc,Tier 3,Intermediate,7.64,5,2,0,1,1,7,4,2,73
+S0649,Cloud Engineer,B.Sc,Tier 2,Advanced,9.53,5,1,1,1,1,3,10,2,78
+S0650,Data Scientist,BCA,Tier 3,Basic,6.94,4,1,1,0,1,10,7,2,74
+S0651,Backend Developer,MCA,Tier 1,Basic,9.89,6,1,0,1,1,10,7,0,82
+S0652,Cloud Engineer,MCA,Tier 1,Intermediate,7.42,3,1,1,1,1,7,6,2,69
+S0653,Machine Learning Engineer,MCA,Tier 3,Intermediate,6.45,3,2,1,0,1,10,10,4,82
+S0654,Cloud Engineer,B.Tech,Tier 3,Basic,7.91,3,1,1,1,1,5,10,3,74
+S0655,Frontend Developer,B.Tech,Tier 3,Advanced,7.2,6,2,1,1,1,5,4,2,79
+S0656,Cloud Engineer,MCA,Tier 3,Advanced,7.44,5,1,1,1,1,5,8,2,74
+S0657,Data Scientist,MCA,Tier 3,Basic,7.47,6,1,1,0,1,9,5,3,77
+S0658,Data Analyst,B.Tech,Tier 3,Advanced,8.85,3,1,1,1,1,5,9,5,85
+S0659,Cloud Engineer,MCA,Tier 2,Basic,6.05,4,1,1,0,1,3,10,0,52
+S0660,Backend Developer,B.Tech,Tier 2,Basic,6.73,3,1,1,1,1,7,9,1,73
+S0661,Data Scientist,BCA,Tier 1,Basic,7.11,5,1,1,0,1,9,6,0,72
+S0662,Backend Developer,BCA,Tier 2,Advanced,6.75,5,0,0,1,1,10,5,4,71
+S0663,Cloud Engineer,B.Tech,Tier 3,Intermediate,8.69,4,2,0,0,1,3,8,2,65
+S0664,Data Analyst,BCA,Tier 3,Intermediate,9.1,2,1,0,1,1,8,7,1,68
+S0665,Frontend Developer,B.Sc,Tier 2,Basic,9.84,4,2,1,0,1,4,10,5,89
+S0666,Full Stack Developer,MCA,Tier 2,Intermediate,8.42,5,2,1,1,1,6,9,0,93
+S0667,Data Analyst,BCA,Tier 2,Advanced,7.23,4,1,1,1,0,4,6,0,65
+S0668,Machine Learning Engineer,B.Sc,Tier 2,Intermediate,8.33,6,2,1,0,1,10,6,4,100
+S0669,Full Stack Developer,B.Tech,Tier 2,Advanced,9.64,5,1,1,1,1,10,9,4,100
+S0670,Data Scientist,B.Sc,Tier 2,Basic,6.71,3,2,1,0,1,10,7,0,74
+S0671,Cloud Engineer,B.Sc,Tier 1,Basic,9.48,5,2,1,0,1,4,7,5,95
+S0672,Data Scientist,B.Tech,Tier 1,Advanced,8.11,4,2,1,0,1,6,10,0,72
+S0673,Frontend Developer,MCA,Tier 3,Basic,7.06,5,0,1,1,1,7,6,3,71
+S0674,Data Scientist,MCA,Tier 2,Advanced,6.54,3,1,1,1,1,9,10,4,88
+S0675,Data Scientist,B.Sc,Tier 1,Advanced,6.58,5,1,1,1,1,7,7,0,76
+S0676,Full Stack Developer,MCA,Tier 2,Advanced,8.82,4,1,1,1,1,6,5,3,81
+S0677,Full Stack Developer,B.Sc,Tier 3,Advanced,8.1,4,1,0,1,1,9,6,3,71
+S0678,Data Scientist,B.Sc,Tier 3,Intermediate,8.85,4,1,1,0,1,10,6,3,78
+S0679,Full Stack Developer,MCA,Tier 2,Basic,8.5,3,1,0,1,1,9,4,3,63
+S0680,AI Engineer,B.Tech,Tier 1,Intermediate,6.56,5,1,1,0,1,9,6,5,88
+S0681,Full Stack Developer,B.Tech,Tier 2,Intermediate,7.58,3,0,1,1,1,7,5,5,73
+S0682,Data Scientist,BCA,Tier 2,Intermediate,7.38,4,1,1,0,1,8,9,0,68
+S0683,Machine Learning Engineer,B.Sc,Tier 2,Advanced,7.51,5,2,1,0,1,10,6,5,100
+S0684,Backend Developer,BCA,Tier 1,Advanced,7.14,5,2,0,1,1,10,10,2,89
+S0685,Data Scientist,B.Sc,Tier 3,Intermediate,7.25,5,2,1,0,1,7,6,2,78
+S0686,Backend Developer,B.Tech,Tier 1,Advanced,9.35,5,2,0,1,1,6,4,3,80
+S0687,Frontend Developer,B.Tech,Tier 2,Basic,6.11,3,0,1,1,1,5,6,0,50
+S0688,Full Stack Developer,BCA,Tier 2,Advanced,8.08,6,2,1,1,1,10,5,1,100
+S0689,Data Analyst,BCA,Tier 2,Intermediate,9.51,5,2,0,1,0,5,5,1,72
+S0690,Full Stack Developer,BCA,Tier 3,Intermediate,8.86,3,2,1,1,1,9,5,2,91
+S0691,Machine Learning Engineer,B.Tech,Tier 3,Advanced,8.0,4,1,1,0,1,7,6,2,70
+S0692,Frontend Developer,B.Tech,Tier 1,Intermediate,6.4,6,1,0,1,1,8,8,4,78
+S0693,Full Stack Developer,B.Tech,Tier 2,Advanced,9.38,3,2,0,1,1,8,9,2,76
+S0694,Backend Developer,BCA,Tier 2,Advanced,7.57,3,1,0,1,1,8,7,1,67
+S0695,Data Scientist,B.Tech,Tier 3,Advanced,8.54,3,2,1,0,1,7,4,3,64
+S0696,Backend Developer,MCA,Tier 2,Basic,7.47,3,0,1,1,1,6,6,0,65
+S0697,Data Scientist,MCA,Tier 3,Basic,7.12,3,1,1,0,1,6,8,2,63
+S0698,Machine Learning Engineer,B.Tech,Tier 2,Basic,6.56,4,2,1,1,1,9,5,1,88
+S0699,Machine Learning Engineer,B.Tech,Tier 2,Basic,6.9,3,1,1,1,1,7,7,3,72
+S0700,Machine Learning Engineer,BCA,Tier 3,Intermediate,8.04,5,2,1,0,1,9,6,0,93
+S0701,Full Stack Developer,BCA,Tier 1,Intermediate,9.7,6,0,1,1,1,7,8,1,83
+S0702,Cloud Engineer,BCA,Tier 2,Intermediate,7.48,4,1,1,1,1,5,5,1,66
+S0703,Data Scientist,MCA,Tier 1,Basic,9.16,6,1,1,0,1,9,9,2,84
+S0704,Frontend Developer,MCA,Tier 3,Advanced,8.92,6,2,0,0,1,8,9,4,96
+S0705,Frontend Developer,B.Tech,Tier 3,Advanced,6.49,3,0,1,1,1,5,5,4,53
+S0706,Cloud Engineer,B.Sc,Tier 1,Basic,9.7,5,1,0,1,1,3,5,0,61
+S0707,Full Stack Developer,B.Tech,Tier 1,Basic,8.75,3,2,0,1,1,9,6,2,74
+S0708,Backend Developer,B.Tech,Tier 1,Basic,6.57,5,2,1,1,1,7,6,3,91
+S0709,AI Engineer,B.Sc,Tier 2,Intermediate,9.0,3,2,1,0,1,7,5,1,73
+S0710,Full Stack Developer,B.Tech,Tier 3,Intermediate,8.86,6,2,1,1,1,7,9,2,100
+S0711,Backend Developer,MCA,Tier 2,Intermediate,6.81,5,1,0,1,1,6,10,1,71
+S0712,Data Scientist,B.Sc,Tier 3,Advanced,6.83,5,1,1,1,1,7,8,0,78
+S0713,Backend Developer,MCA,Tier 1,Intermediate,6.31,3,0,1,1,1,6,7,3,58
+S0714,Data Scientist,BCA,Tier 3,Basic,8.68,3,2,1,1,1,7,8,3,84
+S0715,Cloud Engineer,B.Sc,Tier 1,Intermediate,8.08,4,2,1,0,1,7,10,0,74
+S0716,Cloud Engineer,BCA,Tier 3,Intermediate,8.94,4,1,0,1,1,7,8,3,70
+S0717,Data Analyst,B.Tech,Tier 3,Advanced,8.64,5,2,1,1,1,7,10,4,100
+S0718,Full Stack Developer,B.Tech,Tier 2,Intermediate,8.51,3,0,0,1,1,10,6,1,62
+S0719,Cloud Engineer,B.Tech,Tier 1,Advanced,6.67,5,1,0,0,1,5,6,0,54
+S0720,Data Analyst,B.Tech,Tier 2,Advanced,7.28,2,0,1,1,1,6,9,1,70
+S0721,Backend Developer,B.Sc,Tier 1,Basic,6.93,4,2,1,1,1,10,4,2,84
+S0722,AI Engineer,MCA,Tier 1,Basic,7.65,4,1,1,1,1,10,8,2,89
+S0723,AI Engineer,BCA,Tier 1,Intermediate,6.85,6,1,1,1,1,9,5,1,88
+S0724,AI Engineer,BCA,Tier 1,Advanced,6.9,5,2,1,1,1,10,8,5,100
+S0725,Data Scientist,MCA,Tier 2,Basic,7.8,4,2,1,1,1,9,7,2,90
+S0726,Machine Learning Engineer,MCA,Tier 2,Intermediate,8.8,3,2,1,0,1,10,4,5,88
+S0727,Full Stack Developer,B.Sc,Tier 2,Basic,7.44,6,0,0,1,1,7,7,3,68
+S0728,AI Engineer,B.Sc,Tier 3,Basic,8.88,5,1,1,0,1,9,5,0,84
+S0729,Machine Learning Engineer,B.Tech,Tier 1,Intermediate,6.33,5,2,1,1,1,10,10,3,93
+S0730,Cloud Engineer,BCA,Tier 1,Intermediate,8.77,3,0,0,1,1,5,9,4,66
+S0731,Frontend Developer,MCA,Tier 2,Advanced,8.77,6,2,1,0,1,5,6,0,82
+S0732,Cloud Engineer,BCA,Tier 1,Basic,6.64,4,2,0,0,1,5,10,5,78
+S0733,Full Stack Developer,MCA,Tier 1,Basic,7.84,5,1,1,1,1,9,4,0,82
+S0734,Data Analyst,BCA,Tier 3,Advanced,6.79,4,2,1,1,0,8,10,4,87
+S0735,Data Scientist,BCA,Tier 1,Advanced,6.55,6,1,1,1,1,7,4,1,72
+S0736,Backend Developer,MCA,Tier 2,Advanced,7.45,3,0,1,1,1,6,10,5,72
+S0737,Cloud Engineer,B.Sc,Tier 3,Advanced,7.61,5,1,0,0,1,5,9,1,60
+S0738,Backend Developer,BCA,Tier 1,Advanced,7.74,5,0,1,1,1,8,9,3,79
+S0739,Data Analyst,MCA,Tier 3,Basic,8.42,4,2,1,1,0,6,10,4,88
+S0740,Full Stack Developer,B.Sc,Tier 2,Basic,6.17,5,1,0,1,1,10,9,2,65
+S0741,AI Engineer,BCA,Tier 2,Intermediate,6.82,4,2,1,0,1,7,7,5,79
+S0742,Frontend Developer,B.Sc,Tier 3,Intermediate,6.35,3,1,1,1,1,4,10,5,69
+S0743,Cloud Engineer,BCA,Tier 1,Intermediate,9.06,2,0,0,0,1,3,4,2,39
+S0744,Full Stack Developer,B.Tech,Tier 3,Advanced,6.85,5,0,1,1,1,10,9,3,86
+S0745,Machine Learning Engineer,MCA,Tier 2,Advanced,7.58,5,1,1,1,1,8,7,3,80
+S0746,Full Stack Developer,B.Sc,Tier 1,Advanced,8.33,4,0,0,1,1,7,10,5,67
+S0747,Data Scientist,B.Tech,Tier 2,Basic,8.78,3,2,1,1,1,10,6,2,90
+S0748,Full Stack Developer,B.Sc,Tier 1,Intermediate,8.37,3,1,0,1,1,8,4,3,61
+S0749,Machine Learning Engineer,BCA,Tier 1,Advanced,6.33,6,2,1,0,1,10,4,0,80
+S0750,AI Engineer,MCA,Tier 1,Intermediate,9.9,3,2,1,0,1,8,10,4,85
+S0751,AI Engineer,B.Sc,Tier 2,Intermediate,9.16,4,2,1,1,1,10,8,0,95
+S0752,Data Scientist,MCA,Tier 1,Intermediate,8.93,6,2,1,1,1,6,10,3,98
+S0753,Data Analyst,MCA,Tier 2,Intermediate,8.52,3,1,1,1,0,5,9,4,79
+S0754,Frontend Developer,MCA,Tier 3,Advanced,6.0,4,2,1,1,1,3,4,1,54
+S0755,Cloud Engineer,BCA,Tier 1,Intermediate,8.63,6,1,1,0,1,5,4,5,78
+S0756,Cloud Engineer,BCA,Tier 3,Intermediate,8.49,5,2,0,1,1,8,6,4,91
+S0757,Cloud Engineer,B.Sc,Tier 1,Intermediate,6.21,5,0,1,0,1,8,10,0,54
+S0758,Machine Learning Engineer,B.Tech,Tier 3,Advanced,7.37,4,2,1,1,1,9,8,1,91
+S0759,Data Analyst,B.Tech,Tier 2,Basic,9.17,2,1,0,1,1,5,7,0,64
+S0760,Machine Learning Engineer,BCA,Tier 2,Intermediate,9.0,3,1,1,0,1,10,5,1,82
+S0761,Machine Learning Engineer,B.Sc,Tier 3,Advanced,9.14,6,1,1,1,1,8,10,5,92
+S0762,Full Stack Developer,B.Tech,Tier 1,Intermediate,7.47,4,0,0,1,1,6,10,0,59
+S0763,AI Engineer,MCA,Tier 1,Advanced,9.57,3,1,1,0,1,9,10,0,83
+S0764,Cloud Engineer,B.Sc,Tier 2,Basic,6.21,3,2,0,0,1,4,5,1,46
+S0765,Frontend Developer,B.Sc,Tier 3,Advanced,8.85,5,0,0,1,1,4,8,5,75
+S0766,Frontend Developer,B.Sc,Tier 2,Intermediate,6.69,6,2,0,0,1,5,4,1,67
+S0767,Frontend Developer,MCA,Tier 3,Intermediate,9.44,2,0,1,0,1,7,5,0,55
+S0768,Data Analyst,B.Sc,Tier 3,Intermediate,7.47,4,1,1,1,0,8,5,1,68
+S0769,Machine Learning Engineer,BCA,Tier 2,Basic,6.77,4,1,1,0,1,10,10,1,83
+S0770,Machine Learning Engineer,BCA,Tier 1,Advanced,9.92,3,1,1,0,1,9,6,1,82
+S0771,AI Engineer,B.Tech,Tier 3,Intermediate,6.04,4,1,1,1,1,8,5,5,71
+S0772,Backend Developer,MCA,Tier 3,Intermediate,6.9,4,0,0,1,1,10,6,0,64
+S0773,Cloud Engineer,MCA,Tier 3,Basic,9.11,6,0,0,0,1,5,7,1,57
+S0774,Data Analyst,BCA,Tier 3,Intermediate,6.1,4,2,1,1,1,8,7,1,72
+S0775,Data Analyst,B.Sc,Tier 3,Basic,7.13,4,0,0,1,1,4,5,3,58
+S0776,Machine Learning Engineer,B.Tech,Tier 1,Advanced,6.57,6,1,1,0,1,7,7,1,72
+S0777,Frontend Developer,B.Sc,Tier 3,Basic,7.92,5,1,0,1,1,5,8,5,83
+S0778,Machine Learning Engineer,MCA,Tier 1,Advanced,7.75,6,1,1,0,1,8,8,5,84
+S0779,Machine Learning Engineer,MCA,Tier 1,Advanced,8.71,3,2,1,0,1,9,7,5,92
+S0780,Data Scientist,MCA,Tier 1,Advanced,6.57,5,2,1,0,1,7,5,1,74
+S0781,Full Stack Developer,BCA,Tier 2,Intermediate,9.2,6,2,1,1,1,9,7,4,100
+S0782,Frontend Developer,B.Tech,Tier 2,Intermediate,8.11,6,1,1,1,1,3,9,2,85
+S0783,Frontend Developer,BCA,Tier 2,Intermediate,9.78,4,2,1,1,1,7,5,3,81
+S0784,Backend Developer,B.Tech,Tier 1,Basic,9.43,6,2,0,1,1,7,10,0,90
+S0785,Backend Developer,B.Tech,Tier 2,Advanced,8.29,4,0,0,1,1,10,9,4,72
+S0786,Machine Learning Engineer,BCA,Tier 2,Basic,9.65,5,1,1,1,1,8,9,5,90
+S0787,Machine Learning Engineer,BCA,Tier 1,Intermediate,9.82,6,1,1,1,1,9,9,5,100
+S0788,Full Stack Developer,BCA,Tier 2,Intermediate,7.68,6,1,1,1,1,8,5,5,93
+S0789,Data Scientist,B.Sc,Tier 3,Advanced,6.8,6,1,1,0,1,10,5,5,83
+S0790,Backend Developer,B.Sc,Tier 2,Intermediate,7.57,4,1,1,1,1,9,9,2,86
+S0791,Frontend Developer,B.Tech,Tier 3,Advanced,9.39,3,2,0,0,1,3,6,5,69
+S0792,Data Scientist,B.Tech,Tier 3,Basic,7.75,5,1,1,0,1,6,7,1,67
+S0793,Machine Learning Engineer,BCA,Tier 2,Advanced,9.77,3,2,1,1,1,8,9,5,91
+S0794,Machine Learning Engineer,MCA,Tier 2,Intermediate,8.89,6,1,1,0,1,9,6,3,90
+S0795,Machine Learning Engineer,MCA,Tier 1,Basic,7.99,5,1,1,1,1,10,9,5,99
+S0796,Cloud Engineer,MCA,Tier 1,Intermediate,6.4,6,0,1,1,1,5,10,5,73
+S0797,Data Scientist,B.Tech,Tier 2,Advanced,9.79,6,2,1,1,1,6,6,3,96
+S0798,Machine Learning Engineer,B.Tech,Tier 2,Advanced,8.21,4,1,1,1,1,7,8,0,74
+S0799,Backend Developer,MCA,Tier 2,Intermediate,7.18,5,0,0,1,1,10,8,1,70
+S0800,Machine Learning Engineer,BCA,Tier 1,Basic,9.46,6,1,1,1,1,8,8,2,86
+S0801,Cloud Engineer,BCA,Tier 1,Basic,9.13,4,1,0,0,1,4,10,2,62
+S0802,Full Stack Developer,B.Tech,Tier 3,Advanced,8.54,5,0,0,1,1,6,8,0,63
+S0803,Frontend Developer,B.Tech,Tier 3,Intermediate,6.61,3,2,1,0,1,8,8,2,72
+S0804,Data Analyst,MCA,Tier 3,Intermediate,9.87,5,1,1,1,0,5,4,2,65
+S0805,Data Scientist,B.Sc,Tier 2,Intermediate,8.67,6,2,1,0,1,8,8,1,85
+S0806,Machine Learning Engineer,B.Sc,Tier 2,Basic,8.31,3,1,1,1,1,7,8,4,79
+S0807,Frontend Developer,MCA,Tier 2,Intermediate,7.2,2,0,1,1,1,8,6,0,59
+S0808,AI Engineer,BCA,Tier 1,Advanced,9.55,3,2,1,1,1,8,5,2,82
+S0809,AI Engineer,B.Sc,Tier 2,Intermediate,8.28,6,2,1,1,1,8,9,0,92
+S0810,Data Scientist,B.Tech,Tier 3,Advanced,9.58,6,1,1,1,1,8,10,4,96
+S0811,Machine Learning Engineer,MCA,Tier 1,Intermediate,7.69,3,2,1,0,1,8,5,0,71
+S0812,Data Analyst,B.Sc,Tier 1,Basic,8.68,4,0,0,1,0,8,7,2,61
+S0813,Frontend Developer,B.Tech,Tier 3,Intermediate,6.71,4,0,0,0,1,7,6,3,57
+S0814,Backend Developer,BCA,Tier 3,Intermediate,6.66,6,1,1,1,1,8,8,2,84
+S0815,Full Stack Developer,B.Tech,Tier 1,Intermediate,6.99,4,0,1,1,1,8,9,0,73
+S0816,Cloud Engineer,MCA,Tier 2,Basic,9.47,3,0,1,0,1,3,6,4,66
+S0817,Data Scientist,B.Sc,Tier 2,Advanced,8.82,6,1,1,0,1,7,10,0,75
+S0818,Cloud Engineer,BCA,Tier 2,Advanced,9.24,2,2,1,1,1,5,9,5,90
+S0819,Data Analyst,MCA,Tier 3,Basic,8.72,2,1,1,1,1,7,10,4,86
+S0820,Frontend Developer,B.Tech,Tier 2,Basic,8.15,6,0,1,0,1,8,9,2,80
+S0821,Machine Learning Engineer,BCA,Tier 1,Basic,6.41,5,2,1,1,1,7,7,4,82
+S0822,Machine Learning Engineer,B.Sc,Tier 1,Intermediate,9.4,3,1,1,1,1,9,8,1,87
+S0823,Cloud Engineer,MCA,Tier 2,Basic,8.85,5,1,1,0,1,6,5,5,82
+S0824,Full Stack Developer,B.Tech,Tier 3,Intermediate,7.0,4,0,0,1,1,6,4,3,53
+S0825,AI Engineer,MCA,Tier 1,Basic,8.19,4,1,1,1,1,9,10,2,89
+S0826,Data Analyst,B.Tech,Tier 2,Intermediate,8.62,5,0,0,1,0,4,9,1,63
+S0827,Full Stack Developer,MCA,Tier 2,Intermediate,9.08,3,1,1,1,1,6,4,3,73
+S0828,Machine Learning Engineer,MCA,Tier 3,Basic,7.88,4,1,1,0,1,9,6,5,88
+S0829,Full Stack Developer,BCA,Tier 3,Advanced,7.34,3,0,1,1,1,8,4,3,66
+S0830,Data Scientist,B.Sc,Tier 1,Advanced,6.66,3,1,1,0,1,10,9,3,74
+S0831,Machine Learning Engineer,B.Sc,Tier 2,Basic,8.76,3,1,1,0,1,10,8,1,83
+S0832,AI Engineer,BCA,Tier 1,Advanced,7.25,4,1,1,0,1,8,5,1,69
+S0833,Data Analyst,B.Tech,Tier 1,Intermediate,7.92,5,2,0,1,1,8,6,2,80
+S0834,Machine Learning Engineer,BCA,Tier 1,Advanced,6.99,3,1,1,1,1,9,5,4,87
+S0835,Backend Developer,BCA,Tier 3,Basic,9.86,5,0,0,1,1,7,7,0,69
+S0836,Full Stack Developer,B.Sc,Tier 1,Advanced,6.58,6,1,0,1,1,8,8,3,74
+S0837,Data Analyst,MCA,Tier 3,Intermediate,7.82,5,1,1,1,1,8,4,0,67
+S0838,AI Engineer,BCA,Tier 2,Intermediate,7.79,5,1,1,1,1,7,5,1,76
+S0839,Cloud Engineer,B.Tech,Tier 2,Basic,9.44,5,1,1,1,1,4,5,1,71
+S0840,Backend Developer,BCA,Tier 2,Advanced,7.99,3,1,1,1,1,9,10,1,83
+S0841,Machine Learning Engineer,MCA,Tier 2,Advanced,6.27,3,2,1,0,1,8,5,4,68
+S0842,Machine Learning Engineer,B.Tech,Tier 2,Intermediate,8.69,4,1,1,0,1,7,6,3,72
+S0843,Data Analyst,B.Sc,Tier 3,Basic,7.22,3,1,1,1,0,5,7,1,67
+S0844,Backend Developer,MCA,Tier 1,Advanced,6.77,4,0,1,1,1,6,4,0,61
+S0845,Backend Developer,BCA,Tier 3,Basic,9.22,4,1,0,1,1,6,9,0,70
+S0846,AI Engineer,MCA,Tier 2,Basic,9.86,6,2,1,1,1,9,6,3,100
+S0847,Frontend Developer,B.Sc,Tier 2,Intermediate,9.28,5,1,1,0,1,7,5,1,71
+S0848,Machine Learning Engineer,BCA,Tier 2,Intermediate,7.68,6,2,1,1,1,7,7,5,96
+S0849,Data Scientist,BCA,Tier 3,Advanced,8.48,4,2,1,0,1,8,8,2,76
+S0850,Cloud Engineer,BCA,Tier 1,Advanced,6.4,3,2,1,0,1,4,9,5,73
+S0851,Machine Learning Engineer,B.Tech,Tier 1,Intermediate,6.17,6,2,1,1,1,7,10,5,86
+S0852,Cloud Engineer,BCA,Tier 3,Advanced,7.76,3,0,0,1,1,6,5,4,61
+S0853,Cloud Engineer,B.Tech,Tier 2,Advanced,9.2,3,2,0,0,1,5,8,1,63
+S0854,Frontend Developer,B.Sc,Tier 2,Intermediate,9.82,2,2,1,0,1,6,7,4,75
+S0855,Frontend Developer,B.Sc,Tier 2,Intermediate,9.47,4,1,1,1,1,5,7,3,76
+S0856,AI Engineer,BCA,Tier 1,Intermediate,8.01,5,1,1,1,1,9,9,5,97
+S0857,Cloud Engineer,MCA,Tier 3,Advanced,8.66,3,1,1,1,1,8,9,0,71
+S0858,AI Engineer,B.Sc,Tier 3,Basic,6.42,5,2,1,0,1,9,10,1,84
+S0859,Data Scientist,B.Tech,Tier 2,Advanced,8.77,5,1,1,1,1,8,6,0,81
+S0860,Machine Learning Engineer,MCA,Tier 1,Basic,6.86,5,1,1,1,1,9,8,2,88
+S0861,Data Scientist,BCA,Tier 3,Intermediate,7.33,4,2,1,1,1,6,5,2,79
+S0862,AI Engineer,BCA,Tier 2,Basic,7.1,4,1,1,1,1,8,6,5,81
+S0863,AI Engineer,MCA,Tier 2,Intermediate,8.26,5,2,1,1,1,7,7,4,94
+S0864,Data Analyst,B.Sc,Tier 1,Basic,6.67,5,0,0,1,1,4,9,0,64
+S0865,Data Analyst,B.Tech,Tier 1,Basic,9.39,5,1,1,1,0,7,9,5,86
+S0866,AI Engineer,MCA,Tier 1,Basic,8.48,5,1,1,1,1,10,9,0,92
+S0867,Backend Developer,MCA,Tier 3,Advanced,7.45,5,2,0,1,1,8,9,1,85
+S0868,Data Scientist,BCA,Tier 1,Intermediate,9.9,4,1,1,0,1,9,8,4,84
+S0869,Machine Learning Engineer,BCA,Tier 1,Intermediate,9.67,5,1,1,0,1,10,7,3,91
+S0870,AI Engineer,MCA,Tier 3,Advanced,6.46,4,2,1,0,1,9,7,2,76
+S0871,Data Scientist,B.Sc,Tier 3,Intermediate,7.84,3,1,1,0,1,6,7,1,62
+S0872,Backend Developer,B.Tech,Tier 3,Basic,6.31,4,0,0,1,1,6,8,4,55
+S0873,Frontend Developer,BCA,Tier 1,Basic,7.12,4,2,1,1,1,8,6,3,79
+S0874,Data Analyst,B.Sc,Tier 1,Basic,7.96,2,0,1,1,1,7,9,3,74
+S0875,Data Scientist,B.Tech,Tier 3,Basic,6.84,4,1,1,0,1,8,7,5,73
+S0876,Cloud Engineer,B.Sc,Tier 3,Basic,7.56,5,2,1,1,1,3,9,0,80
+S0877,Machine Learning Engineer,BCA,Tier 1,Advanced,8.93,5,2,1,1,1,10,9,0,100
+S0878,AI Engineer,B.Tech,Tier 1,Basic,6.55,5,1,1,0,1,7,7,5,76
+S0879,Full Stack Developer,MCA,Tier 3,Intermediate,8.06,3,1,0,1,1,9,7,1,67
+S0880,Machine Learning Engineer,BCA,Tier 3,Basic,7.49,3,2,1,0,1,10,10,1,86
+S0881,Frontend Developer,BCA,Tier 2,Advanced,9.17,6,0,1,0,1,4,5,1,66
+S0882,Backend Developer,B.Tech,Tier 3,Advanced,6.23,4,0,1,1,1,7,9,2,63
+S0883,Machine Learning Engineer,MCA,Tier 3,Basic,9.98,5,2,1,1,1,9,10,5,100
+S0884,Data Scientist,BCA,Tier 3,Advanced,7.12,6,2,1,0,1,6,6,0,76
+S0885,Cloud Engineer,B.Sc,Tier 2,Intermediate,7.62,5,1,0,0,1,4,6,4,69
+S0886,Data Scientist,B.Tech,Tier 3,Basic,8.6,3,2,1,0,1,8,9,4,80
+S0887,Cloud Engineer,BCA,Tier 2,Advanced,8.04,5,2,1,1,1,4,8,1,83
+S0888,Machine Learning Engineer,B.Sc,Tier 1,Intermediate,9.84,5,2,1,0,1,10,4,5,100
+S0889,Data Scientist,B.Sc,Tier 2,Advanced,8.32,4,1,1,1,1,7,5,1,76
+S0890,Machine Learning Engineer,MCA,Tier 2,Basic,7.58,6,1,1,1,1,7,5,5,85
+S0891,Data Analyst,B.Sc,Tier 3,Advanced,7.97,5,1,1,1,0,7,7,4,79
+S0892,Frontend Developer,B.Sc,Tier 3,Intermediate,8.4,3,1,1,1,1,7,9,4,80
+S0893,Data Analyst,B.Tech,Tier 1,Intermediate,6.51,5,1,1,1,1,7,7,2,77
+S0894,Machine Learning Engineer,MCA,Tier 3,Basic,6.55,5,1,1,0,1,10,10,5,92
+S0895,Cloud Engineer,B.Tech,Tier 1,Intermediate,8.55,5,2,0,1,1,8,6,2,80
+S0896,Frontend Developer,B.Tech,Tier 1,Advanced,6.57,5,2,0,1,1,5,10,3,89
+S0897,Frontend Developer,B.Sc,Tier 3,Basic,6.38,3,1,1,1,1,4,4,1,48
+S0898,Cloud Engineer,B.Sc,Tier 3,Intermediate,7.18,6,2,1,0,1,6,4,1,72
+S0899,Backend Developer,BCA,Tier 1,Advanced,8.34,3,0,0,1,1,8,7,3,65
+S0900,AI Engineer,B.Tech,Tier 1,Intermediate,9.1,4,1,1,1,1,9,9,4,96
+S0901,Full Stack Developer,B.Tech,Tier 1,Basic,6.32,6,0,1,1,1,6,10,3,71
+S0902,Data Scientist,BCA,Tier 1,Basic,8.64,5,2,1,1,1,7,5,3,91
+S0903,Data Analyst,B.Tech,Tier 2,Intermediate,6.27,5,0,1,1,1,4,4,5,54
+S0904,AI Engineer,B.Sc,Tier 1,Basic,9.69,4,1,1,0,1,9,6,4,90
+S0905,Backend Developer,B.Sc,Tier 3,Advanced,9.2,3,2,0,1,1,9,7,3,80
+S0906,Backend Developer,B.Tech,Tier 1,Advanced,7.33,5,0,0,1,1,8,4,4,63
+S0907,Data Analyst,B.Sc,Tier 3,Advanced,6.02,2,0,1,1,1,5,8,4,61
+S0908,Frontend Developer,B.Tech,Tier 2,Intermediate,6.07,5,1,1,0,1,5,7,1,59
+S0909,Frontend Developer,B.Tech,Tier 3,Intermediate,9.08,4,0,1,1,1,8,4,5,66
+S0910,Backend Developer,MCA,Tier 2,Basic,7.65,6,1,0,1,1,6,7,0,73
+S0911,Frontend Developer,BCA,Tier 3,Advanced,9.6,3,1,0,1,1,7,8,0,68
+S0912,Cloud Engineer,BCA,Tier 3,Intermediate,9.96,5,2,0,0,1,8,4,2,70
+S0913,Full Stack Developer,B.Tech,Tier 2,Intermediate,8.77,4,0,0,1,1,8,9,0,63
+S0914,AI Engineer,B.Sc,Tier 1,Advanced,8.06,6,2,1,1,1,9,10,3,100
+S0915,Frontend Developer,BCA,Tier 1,Basic,6.73,2,1,1,1,1,8,10,1,71
+S0916,Full Stack Developer,BCA,Tier 1,Intermediate,6.17,6,1,0,1,1,6,9,3,63
+S0917,Machine Learning Engineer,MCA,Tier 2,Basic,8.24,5,1,1,0,1,10,10,5,95
+S0918,Full Stack Developer,MCA,Tier 3,Intermediate,9.13,4,2,1,1,1,6,6,4,92
+S0919,Frontend Developer,B.Tech,Tier 2,Intermediate,7.94,5,0,0,0,1,5,8,1,66
+S0920,AI Engineer,B.Tech,Tier 1,Intermediate,7.4,3,2,1,1,1,10,5,3,91
+S0921,Data Analyst,BCA,Tier 2,Advanced,9.0,5,0,1,1,1,6,7,5,78
+S0922,Machine Learning Engineer,MCA,Tier 2,Intermediate,7.24,3,2,1,1,1,7,9,3,78
+S0923,Data Scientist,B.Tech,Tier 1,Intermediate,8.58,6,1,1,0,1,9,4,1,72
+S0924,Data Analyst,BCA,Tier 3,Intermediate,7.4,2,1,0,1,0,5,4,1,47
+S0925,Data Analyst,B.Tech,Tier 3,Basic,8.45,3,0,0,1,1,6,8,4,67
+S0926,AI Engineer,MCA,Tier 3,Basic,8.33,3,1,1,1,1,10,7,0,86
+S0927,Full Stack Developer,B.Sc,Tier 3,Basic,6.65,6,0,1,1,1,7,4,0,70
+S0928,Backend Developer,B.Sc,Tier 3,Intermediate,9.77,4,0,1,1,1,7,8,1,75
+S0929,Full Stack Developer,B.Sc,Tier 3,Advanced,7.91,4,0,1,1,1,7,5,0,72
+S0930,Cloud Engineer,B.Sc,Tier 2,Advanced,6.17,6,0,0,0,1,6,7,2,47
+S0931,Data Analyst,B.Tech,Tier 1,Intermediate,7.24,3,2,1,1,0,4,5,4,74
+S0932,Machine Learning Engineer,MCA,Tier 3,Intermediate,9.8,6,2,1,0,1,10,9,5,100
+S0933,Full Stack Developer,BCA,Tier 3,Advanced,9.22,4,1,0,1,1,8,10,2,73
+S0934,Data Analyst,MCA,Tier 1,Basic,9.02,3,2,0,1,1,7,6,5,79
+S0935,Backend Developer,B.Tech,Tier 3,Advanced,7.87,4,0,0,1,1,8,8,0,64
+S0936,Cloud Engineer,B.Tech,Tier 1,Basic,9.11,3,2,1,0,1,8,8,5,89
+S0937,AI Engineer,BCA,Tier 2,Advanced,9.7,4,1,1,0,1,7,8,0,72
+S0938,AI Engineer,MCA,Tier 3,Advanced,7.82,5,2,1,1,1,9,4,0,91
+S0939,Data Scientist,B.Sc,Tier 2,Advanced,6.54,5,1,1,0,1,9,9,1,75
+S0940,AI Engineer,BCA,Tier 1,Intermediate,6.16,6,1,1,0,1,8,8,5,72
+S0941,Machine Learning Engineer,MCA,Tier 3,Basic,8.38,3,1,1,1,1,9,8,3,87
+S0942,Cloud Engineer,BCA,Tier 1,Basic,8.24,3,0,1,1,1,8,8,2,67
+S0943,Machine Learning Engineer,MCA,Tier 1,Basic,6.79,5,1,1,1,1,8,6,5,83
+S0944,Frontend Developer,BCA,Tier 2,Intermediate,7.87,5,2,0,0,1,6,8,5,88
+S0945,Frontend Developer,B.Sc,Tier 2,Intermediate,7.71,5,1,1,0,1,6,9,2,79
+S0946,Full Stack Developer,B.Tech,Tier 1,Intermediate,7.33,5,1,0,1,1,10,10,5,81
+S0947,Cloud Engineer,B.Tech,Tier 1,Intermediate,9.16,4,0,1,0,1,4,5,4,67
+S0948,Frontend Developer,BCA,Tier 1,Basic,7.16,2,2,0,1,1,6,6,1,63
+S0949,Data Analyst,MCA,Tier 2,Basic,8.74,2,2,0,1,1,4,9,5,80
+S0950,Full Stack Developer,MCA,Tier 3,Advanced,7.13,6,0,1,1,1,10,6,5,90
+S0951,Frontend Developer,B.Sc,Tier 1,Advanced,6.47,4,0,0,0,1,5,8,2,53
+S0952,Machine Learning Engineer,B.Tech,Tier 1,Intermediate,7.5,3,1,1,1,1,10,4,4,84
+S0953,Frontend Developer,BCA,Tier 3,Basic,8.02,3,0,0,1,1,7,9,1,64
+S0954,Frontend Developer,B.Tech,Tier 2,Intermediate,7.07,3,1,0,1,1,3,4,0,50
+S0955,Data Scientist,B.Tech,Tier 1,Intermediate,7.64,3,1,1,1,1,10,10,3,88
+S0956,Data Analyst,B.Sc,Tier 3,Basic,8.51,5,2,0,1,1,6,7,1,80
+S0957,Frontend Developer,BCA,Tier 3,Basic,8.64,3,2,1,1,1,5,9,0,76
+S0958,AI Engineer,BCA,Tier 1,Advanced,9.13,3,2,1,1,1,8,8,3,84
+S0959,Backend Developer,BCA,Tier 1,Intermediate,8.94,4,2,1,1,1,6,6,5,90
+S0960,Cloud Engineer,B.Sc,Tier 2,Advanced,9.96,3,2,1,1,1,4,8,2,78
+S0961,AI Engineer,BCA,Tier 2,Intermediate,6.42,6,1,1,1,1,7,9,3,71
+S0962,Backend Developer,B.Sc,Tier 2,Basic,9.31,4,1,1,1,1,8,4,0,74
+S0963,Data Analyst,B.Sc,Tier 1,Advanced,8.21,4,1,1,1,0,6,7,5,78
+S0964,Data Analyst,BCA,Tier 3,Intermediate,7.48,4,2,0,1,0,4,7,2,66
+S0965,Data Analyst,BCA,Tier 2,Advanced,6.38,5,0,1,1,0,4,9,3,61
+S0966,Data Scientist,BCA,Tier 1,Basic,7.02,6,2,1,1,1,8,7,1,92
+S0967,Full Stack Developer,MCA,Tier 1,Advanced,9.22,4,2,0,1,1,8,4,5,77
+S0968,Machine Learning Engineer,B.Sc,Tier 1,Basic,8.92,6,1,1,0,1,8,7,3,80
+S0969,AI Engineer,B.Tech,Tier 2,Intermediate,7.11,6,1,1,0,1,7,9,3,76
+S0970,AI Engineer,B.Sc,Tier 1,Intermediate,6.13,3,1,1,0,1,7,4,1,49
+S0971,Data Scientist,B.Sc,Tier 1,Advanced,7.51,4,1,1,0,1,7,10,3,71
+S0972,Data Scientist,B.Tech,Tier 3,Basic,6.3,6,2,1,1,1,10,4,2,83
+S0973,Machine Learning Engineer,MCA,Tier 1,Advanced,9.74,3,1,1,1,1,8,10,2,80
+S0974,Machine Learning Engineer,B.Tech,Tier 3,Intermediate,7.35,3,1,1,1,1,9,5,5,89
+S0975,Frontend Developer,BCA,Tier 3,Advanced,7.65,5,1,0,0,1,3,5,1,60
+S0976,Full Stack Developer,MCA,Tier 2,Intermediate,7.26,3,2,0,1,1,8,6,1,69
+S0977,Full Stack Developer,B.Sc,Tier 2,Basic,7.93,3,0,1,1,1,8,8,2,73
+S0978,Data Scientist,B.Tech,Tier 1,Basic,6.06,6,1,1,1,1,9,6,3,79
+S0979,Full Stack Developer,B.Tech,Tier 2,Basic,9.59,3,0,0,1,1,9,7,5,67
+S0980,Backend Developer,BCA,Tier 2,Basic,7.57,3,2,1,1,1,10,5,3,89
+S0981,Frontend Developer,BCA,Tier 2,Advanced,7.75,5,1,0,0,1,4,9,0,70
+S0982,Data Analyst,BCA,Tier 3,Advanced,9.13,3,2,0,1,0,7,9,5,79
+S0983,Full Stack Developer,BCA,Tier 2,Advanced,9.64,5,2,1,1,1,8,5,3,99
+S0984,Cloud Engineer,B.Tech,Tier 2,Intermediate,8.97,4,2,1,0,1,4,6,1,70
+S0985,Backend Developer,MCA,Tier 1,Basic,6.82,5,1,1,1,1,6,10,3,81
+S0986,Data Analyst,MCA,Tier 2,Basic,6.48,2,0,1,1,1,8,7,2,60
+S0987,Machine Learning Engineer,B.Sc,Tier 3,Advanced,6.68,3,2,1,0,1,9,8,3,84
+S0988,Backend Developer,MCA,Tier 2,Basic,6.01,6,2,1,1,1,9,4,0,82
+S0989,AI Engineer,BCA,Tier 2,Advanced,9.67,5,1,1,0,1,10,7,4,95
+S0990,Full Stack Developer,BCA,Tier 1,Intermediate,6.31,6,1,0,1,1,7,5,4,67
+S0991,Full Stack Developer,BCA,Tier 2,Intermediate,8.51,6,2,1,1,1,7,6,0,96
+S0992,Cloud Engineer,BCA,Tier 2,Advanced,7.24,2,1,1,0,1,6,6,2,60
+S0993,Machine Learning Engineer,BCA,Tier 1,Basic,7.96,4,1,1,1,1,10,8,2,90
+S0994,Data Scientist,B.Sc,Tier 1,Basic,8.69,4,1,1,0,1,7,8,5,76
+S0995,Data Analyst,B.Tech,Tier 1,Intermediate,9.4,4,0,0,1,0,8,5,1,58
+S0996,Frontend Developer,MCA,Tier 2,Advanced,6.69,5,0,0,1,1,6,8,0,69
+S0997,Data Analyst,BCA,Tier 1,Advanced,7.8,4,0,1,1,1,8,7,4,75
+S0998,Frontend Developer,B.Tech,Tier 3,Basic,9.59,3,1,1,1,1,4,9,5,80
+S0999,Machine Learning Engineer,MCA,Tier 3,Basic,7.29,3,1,1,0,1,7,4,4,65
+S1000,Backend Developer,MCA,Tier 1,Intermediate,8.94,4,1,1,1,1,7,10,1,81
